@@ -20117,8 +20117,8 @@
 - number: "1220"
   prize: "no"
   informal_status:
-    state: "not provable"
-    last_update: "2026-09-26"
+    state: "open"
+    last_update: "2026-09-12"
   formal_status:
     state: "Lean"
     last_update: "2026-09-26"
