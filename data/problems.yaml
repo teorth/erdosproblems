@@ -11636,6 +11636,7 @@
     last_update: "2025-08-31"
   formal_status:
     state: "unformalized"
+    note: "The prime-count case has a Lean proof by Beeson and Roșu using Bonfioli’s library. Koa Okano translated it to the simplex-tiling formulation (https://github.com/KoaOkano/erdos-prize-formalizations/pull/4). The full classification includes composite counts and remains open."
   status:
     state: "open"
     last_update: "2025-08-31"
