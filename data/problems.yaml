@@ -2056,9 +2056,9 @@
     last_update: "2025-12-28"
   formal_status:
     state: "Lean"
-    last_update: "2026-11-24"
+    last_update: "2026-11-28"
     url: "https://github.com/zhangteng2000/ehp-lemniscate-verification-20261108/blob/f40d41fa0a73b47d19f36574ed06c0fab387b5f1/lean/EHP/MainTheorem.lean#L42-L50"
-    note: "Teng Zhang formalized the lemniscate length inequality for every positive degree and classified the equality cases."
+    note: "Teng Zhang proved the lemniscate length inequality for every positive degree and classified equality. Koa Okano translated the inequality to the registered polynomial statement. An independent source build and axiom audit passed (https://github.com/KoaOkano/erdos-prize-formalizations/actions/runs/46158727510/job/141065205423)."
   status:
     state: "falsifiable"
     last_update: "2025-12-28"
