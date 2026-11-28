@@ -11636,7 +11636,7 @@
     last_update: "2025-08-31"
   formal_status:
     state: "unformalized"
-    note: "Beeson and Roșu classified the prime counts using Bonfioli’s Lean library. Koa Okano proved the equivalence with the simplex-tiling formulation for every count. An independent source build verifies the prime criterion, including existence (https://github.com/KoaOkano/erdos-prize-formalizations/actions/runs/46179251096/job/141084859134). The general composite case remains open."
+    note: "Beeson and Roșu classified prime tile counts using Bonfioli’s Lean library. Koa Okano proved the equivalence with the registered simplex tilings for every count. For tiles similar to the target, an independent Lean build verifies the Snover–Waiveris–Williams classification as sums of two squares (zero allowed) or three times a square. It also verifies closure under square multiplication for arbitrary congruent tilings (https://github.com/KoaOkano/erdos-prize-formalizations/actions/runs/46190791817/job/141120865624). The unrestricted composite case remains open."
   status:
     state: "open"
     last_update: "2025-08-31"
