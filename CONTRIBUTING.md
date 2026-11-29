@@ -177,7 +177,11 @@ Asking a large language model to directly generate a sequence, as opposed to gen
 
 ## Discussion of potential solutions to Erdős problems
 
-In general, discussion of Erdős problems should occur on the web site for that problem.  The issue system here is mostly intended for matters relating to the database entries, or for topics which for some reason cannot be easily discussed on the main site (e.g., if they span multiple problems rather than just one).  AI-generated issues will, at a bare minimum, need to disclose their use of AI, and will likely be closed if they are not contributing a significant amount of value.
+The issue system here is intended for matters relating to the database entries (status, formalization, OEIS links, tags, and the scripts and site that render them), or for topics about the database that span multiple problems.  It is not a venue for reporting mathematical progress on individual problems.
+
+**Research updates should be sent to Thomas Bloom, who maintains [erdosproblems.com](https://www.erdosproblems.com), at erdosproblemsonline@gmail.com, rather than posted here.**  This includes new proofs or disproofs, improved bounds or constructions, new computations or sequence values, relevant references, and corrections to a problem's statement or commentary.  Issues of this kind will be closed with a pointer to that address.  Once the problem page has been updated to reflect a new result, a pull request updating the corresponding database entry (for instance its **informal_status**) is welcome; changes to **informal_status** are generally held until the problem page reflects the result they rely on.
+
+AI-generated issues will, at a bare minimum, need to disclose their use of AI, and will likely be closed if they are not contributing a significant amount of value.
 
 ## How to cite this database
 
