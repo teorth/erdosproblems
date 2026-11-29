@@ -20278,7 +20278,7 @@
     last_update: "2025-12-04"
   forum:
     posts: 1
-  oeis: ["A056828", "A392342", "A392343", "possible"]
+  oeis: ["A056828", "A392342", "A392343", "A401477", "A401478", "possible"]
   tags: ["number theory", "powerful"]
 
 - number: "1108"
