@@ -125,7 +125,7 @@
   status:
     state: "verifiable"
     last_update: "2025-08-31"
-  oeis: ["N/A"]
+  oeis: ["A399152"]
   formalized:
     state: "yes"
     last_update: "2026-04-20"
