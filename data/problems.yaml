@@ -22977,8 +22977,8 @@
       adapted from Shelah-Stanley 1987, Section 3); registered in the Palomar registry
       as PALOMAR-2026-09-26-000001. Independence is not formalized."
   status:
-    state: "open"
-    last_update: "2026-09-12"
+    state: "open (Lean)"
+    last_update: "2026-09-26"
   formalized:
     state: "no"
     last_update: "2026-09-12"
