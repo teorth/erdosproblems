@@ -26,6 +26,22 @@ What this script checks, and what it does not.
 The witnesses for n = 6, 7, 8 are taken from the erdosproblems.com thread on problem 506 and from the comments
 to issue #297 (the 8-point set is R. Wrona's, scaled to integers).  For n >= 9 the witness is n-1 points on a
 circle, as many as possible in antipodal pairs, together with the centre.
+
+Variant: no three points on a line.  If in addition no three of the points are collinear, every triple
+determines a circle and the minimum, here f_nc(n), is larger:
+
+    n = 4, 5, ...:   4, 7, 11, 16, 20, 29, 37, 46, 56, 67, ...
+    f_nc(n) = 1 + C(n-1, 2) for every n >= 4 except n = 8, and f_nc(8) = 20
+
+(L. Wang, arXiv:2608.19844, Corollary 1.3).  In particular f_nc(4) = 4, against f(4) = 3 above.
+
+* Upper bounds, n = 4..13: checked here in the same way (`WITNESSES_NC`, with `no_three_collinear`).  For
+  n != 8 the witness is n-1 points on a circle and one further point on none of their secants.  For n = 8 it is
+  the image of the two concentric squares (+-1, +-1), (+-2, +-2) under inversion in the unit circle centred at
+  (-1, 0), scaled to integers; the squares determine 18 circles and 2 three-point lines, and the inversion turns
+  these into 20 circles.  Wang gives the same construction with centre (0, 10).
+* Lower bound, n = 4: the second case of the hand argument above.
+* Lower bounds, n >= 5: NOT checked here; they are Wang's.
 """
 from __future__ import annotations
 
@@ -47,9 +63,22 @@ WITNESSES = {
 }
 
 
+KNOWN_NC = {4: 4, 5: 7, 6: 11, 7: 16, 8: 20, 9: 29, 10: 37, 11: 46, 12: 56, 13: 67}
+
+WITNESSES_NC = {
+    **{n: _CIRCLE[: n - 1] + [(1, 1)] for n in range(4, 14)},                        # (1, 1) is on no secant of _CIRCLE
+    8: [(26, 13), (15, 10), (0, 65), (-13, 26), (26, -13), (15, -10), (0, -65), (-13, -26)],
+}
+
+
 def formula(n: int) -> int:
     """The value of f(n) for n >= 9."""
     return 1 + comb(n - 1, 2) - (n - 1) // 2
+
+
+def formula_nc(n: int) -> int:
+    """The value of f_nc(n) for every n >= 4 except n = 8."""
+    return 1 + comb(n - 1, 2)
 
 
 def collinear(a, b, c) -> bool:
@@ -88,6 +117,10 @@ def admissible(points) -> bool:
     return not any(len(c) == n for c in circles(points))
 
 
+def no_three_collinear(points) -> bool:
+    return not any(collinear(*t) for t in combinations(points, 3))
+
+
 def count_circles(points) -> int:
     return len(circles(points))
 
@@ -98,7 +131,17 @@ def known_min_circles(n: int) -> int | None:
     return formula(n) if n >= 9 else None
 
 
+def known_min_circles_nc(n: int) -> int | None:
+    """The minimum when no three of the points are collinear."""
+    if n in KNOWN_NC:
+        return KNOWN_NC[n]
+    return formula_nc(n) if n >= 9 else None
+
+
 if __name__ == "__main__":
     for n, pts in sorted(WITNESSES.items()):
         assert admissible(pts)
         print(n, KNOWN[n], "witness has", count_circles(pts), "circles")
+    for n, pts in sorted(WITNESSES_NC.items()):
+        assert admissible(pts) and no_three_collinear(pts)
+        print(n, KNOWN_NC[n], "no three collinear: witness has", count_circles(pts), "circles")
