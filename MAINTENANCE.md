@@ -90,6 +90,12 @@ Settled, so they need not be reopened.
 * **formal-conjectures records are trusted.** A `formal_proof` link there for
   every main theorem is enough for `formal_status: Lean`, without an
   independent build or axiom audit (#566).
+* **A Palomar registration counts the same way.** A `registered` entry at
+  [palomar-registry.org](https://palomar-registry.org) whose repository and
+  commit match the PR's link is enough for `formal_status: Lean` (#485).
+  Check it at the source, `https://data.palomar-registry.org/versions/<id>.json`
+  and the `entries/<id>-vN.json` it points to, never from the PR's text.
+  `triage.py` does not check Palomar yet, so such PRs still land in `REVIEW`.
 * **A partial formalization is not a formalized solution.** If the Lean covers
   only part of what the problem asks, `formal_status` stays `unformalized`
   (#547, problem 504).
@@ -113,7 +119,6 @@ Items parked with a reason. `triage.py` reports anything written **#N** here as
 | **#479** (620 → solved) | Waiting for the problem page to cite arXiv:2607.16118. |
 | **#553** (985 → proved) | Waiting for the page; the argument uses Alpöge's proof of GRH for Dirichlet L-functions. |
 | **#570** (742 → proved) | Waiting for the page to cite the Das–Fox preprint. |
-| **#485** (1220) | Asked the author (2026-11-22) to leave `informal_status` at `open`, giving `open (Lean)`. |
 | **#562** (20, 114) | Waiting for formal-conjectures to link the proofs; asked to drop the note on 634. |
 | **#549** (700) | Data change fine; asked the author to remove the stray `oeis_scan.py`. |
 | **#366** (593) | Draft, by the author's choice. |

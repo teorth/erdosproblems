@@ -407,6 +407,8 @@ def housekeeping(main_db, fc):
             cat = rec["category"]
             if lag and lag[-1]["problem"] == n:
                 continue            # already listed above; one row per problem
+            if formal == "Lean":
+                continue            # "open (Lean)" etc. differ from FC by design (issue #346)
             if cat.startswith("research"):
                 fc_solved = cat.endswith("solved")
                 if fc_solved != (informal in SOLVED) and informal not in (
