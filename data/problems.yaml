@@ -8367,8 +8367,8 @@
     last_update: "2025-08-31"
   oeis: ["A074738", "A399690", "A399691", "A399697", "A399698"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-11-30"
   tags: ["number theory", "divisors"]
 
 - number: "447"
@@ -22972,10 +22972,10 @@
     state: "Lean"
     last_update: "2026-09-26"
     url: "https://github.com/jbaelaw/erdos1220-lean"
-    note: "Lean 4 / Mathlib proof (commit 9cb81ff, standard axioms) that ZFC does not prove the
-      affirmative answer, via a model with lambda = beth_{c^+} (forcing adapted from
-      Shelah-Stanley 1987, Section 3); registered in the Palomar registry as
-      PALOMAR-2026-09-26-000001. Independence is not formalized."
+    note: "Lean 4 / Mathlib proof (commit 9cb81ff, standard axioms) that ZFC does
+      not prove the affirmative answer, via a model with lambda = beth_{c^+} (forcing
+      adapted from Shelah-Stanley 1987, Section 3); registered in the Palomar registry
+      as PALOMAR-2026-09-26-000001. Independence is not formalized."
   status:
     state: "open"
     last_update: "2026-09-12"
