@@ -427,7 +427,7 @@
   status:
     state: "falsifiable"
     last_update: "2025-08-31"
-  oeis: ["A389646"]
+  oeis: ["A389646", "A387954"]
   formalized:
     state: "yes"
     last_update: "2026-02-17"
@@ -6360,7 +6360,7 @@
   status:
     state: "open"
     last_update: "2025-08-31"
-  oeis: ["A080200", "A005282"]
+  oeis: ["A080200", "A005282", "A394212"]
   formalized:
     state: "yes"
     last_update: "2025-08-31"
@@ -7012,7 +7012,7 @@
   status:
     state: "open"
     last_update: "2025-08-31"
-  oeis: ["A388851", "A387184", "A389117", "A389148"]
+  oeis: ["A388851", "A387184", "A389117", "A389148", "A387186", "A392333"]
   formalized:
     state: "no"
     last_update: "2025-08-31"
@@ -8545,7 +8545,7 @@
   status:
     state: "open"
     last_update: "2025-08-31"
-  oeis: ["A034694", "A061026", "A398758"]
+  oeis: ["A034694", "A061026", "A398758", "A402157"]
   formalized:
     state: "yes"
     last_update: "2026-06-07"
@@ -8583,7 +8583,7 @@
   status:
     state: "falsifiable"
     last_update: "2025-08-31"
-  oeis: ["A056604"]
+  oeis: ["A056604", "A400055"]
   formalized:
     state: "yes"
     last_update: "2025-11-21"
@@ -10043,7 +10043,7 @@
   status:
     state: "solved (Lean)"
     last_update: "2026-11-28"
-  oeis: ["A387543", "A387698"]
+  oeis: ["A387543", "A387698", "A387699"]
   formalized:
     state: "yes"
     last_update: "2026-09-22"
@@ -10461,7 +10461,7 @@
   status:
     state: "decidable"
     last_update: "2025-08-31"
-  oeis: ["A389335"]
+  oeis: ["A389335", "A389334"]
   formalized:
     state: "yes"
     last_update: "2026-10-11"
@@ -11372,7 +11372,7 @@
   status:
     state: "proved"
     last_update: "2025-08-31"
-  oeis: ["A401948"]
+  oeis: ["A401948", "A401947"]
   formalized:
     state: "no"
     last_update: "2025-08-31"
@@ -17497,7 +17497,7 @@
   status:
     state: "open"
     last_update: "2025-08-31"
-  oeis: ["A387864"]
+  oeis: ["A387864", "A387863"]
   formalized:
     state: "yes"
     last_update: "2025-08-31"
