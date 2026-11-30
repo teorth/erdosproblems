@@ -12,11 +12,11 @@ The figures are still generated, and the per-problem table on the [main page](RE
 There are 1221 problems in total, of which
 - [114](https://teorth.github.io/erdosproblems/?prize=yes) are attached to a monetary prize.
 - [339](https://teorth.github.io/erdosproblems/?status=proved) have been proved.
-  - [255](https://teorth.github.io/erdosproblems/?status=proved&formal=Lean) of these proofs have been formalized in [Lean](https://lean-lang.org/).
+  - [259](https://teorth.github.io/erdosproblems/?status=proved&formal=Lean) of these proofs have been formalized in [Lean](https://lean-lang.org/).
 - [144](https://teorth.github.io/erdosproblems/?status=disproved) have been disproved.
-  - [110](https://teorth.github.io/erdosproblems/?status=disproved&formal=Lean) of these disproofs have been formalized in [Lean](https://lean-lang.org/).
+  - [112](https://teorth.github.io/erdosproblems/?status=disproved&formal=Lean) of these disproofs have been formalized in [Lean](https://lean-lang.org/).
 - [104](https://teorth.github.io/erdosproblems/?status=solved) have been otherwise solved.
-  - [61](https://teorth.github.io/erdosproblems/?status=solved&formal=Lean) of these solutions have been formalized in [Lean](https://lean-lang.org/).
+  - [64](https://teorth.github.io/erdosproblems/?status=solved&formal=Lean) of these solutions have been formalized in [Lean](https://lean-lang.org/).
 - [5](https://teorth.github.io/erdosproblems/?status=not+provable) appear to be open, but cannot be proven from the axioms of ZFC. (not provable)
 - [9](https://teorth.github.io/erdosproblems/?status=not+disprovable) appear to be open, but cannot be disproven from the axioms of ZFC. (not disprovable)
 - [4](https://teorth.github.io/erdosproblems/?status=independent) are known to be independent of the ZFC axioms of mathematics. (independent)
@@ -26,7 +26,7 @@ There are 1221 problems in total, of which
 - [570](https://teorth.github.io/erdosproblems/?status=open) appear to be completely open.
 - 11 have ambiguous statements.
 - 0 have a literature review requested.
-- [435](https://teorth.github.io/erdosproblems/?formal=Lean) have a *solution* formalized in [Lean](https://lean-lang.org/).  This need not be a subset of the solved problems above: a formalized solution that has not yet been digested by a human reader keeps its informal status (so can appear as, e.g., "open (Lean)").
+- [481](https://teorth.github.io/erdosproblems/?formal=Lean) have a *solution* formalized in [Lean](https://lean-lang.org/).  This need not be a subset of the solved problems above: a formalized solution that has not yet been digested by a human reader keeps its informal status (so can appear as, e.g., "open (Lean)").
 - [1024](https://teorth.github.io/erdosproblems/?formalized=yes) have their *statements* formalized in [Lean](https://lean-lang.org/) in the [Formal Conjectures Repository](https://github.com/google-deepmind/formal-conjectures).
 - [398](https://teorth.github.io/erdosproblems/?oeis=linked) have been linked to 522 distinct [OEIS](https://oeis.org/) sequences, with a total of 611 links created.
   - 148 of these OEIS sequences were added since the creation of this database (A387000 onwards).
