@@ -1,38 +1,104 @@
 #!/usr/bin/env python3
-"""Minimum number of distinct circles through 3 of n points, not all cocircular.
+"""Minimum number of circles determined by n points (Erdős problem 506, issue #297).
 
-Erdős problem 506 (issue #297). For n ≤ 5 we certify values by exhaustive
-combinatorial enumeration of circle incidences on small point sets in general
-position / regular polygons with one perturbation.
+Convention (Elliott 1967, also used in the comments to issue #297): the n points are distinct, not all on a
+line and not all on a circle; f(n) is the minimum number of distinct circles that pass through at least three
+of the points.  Lines are not counted.  With three points there is nothing to minimise over (three
+non-collinear points lie on a circle), so the sequence starts at n = 4.
 
-Known elementary values:
-  f(3) is undefined under the problem's "not all on a circle" hypothesis
-  (any 3 non-collinear points are cocircular). The sequence starts at n = 4.
-  f(4) = 4: four points, no three collinear, not cocircular ⇒ every triple
-  determines a distinct circle.
-  f(5) = 10 for points in general position (no 3 collinear, no 4 cocircular);
-  fewer is possible with controlled cocircularities, and the minimum is 5
-  (regular pentagon has 5 diagonals' circumcircles of triples? actually a
-  regular pentagon is cyclic — excluded). One interior point of a square:
-  the four triples containing the interior point give 4 circles, plus the
-  square's circumcircle is absent since the four outer are cocircular — wait
-  four outer are cocircular so the configuration is excluded if we consider
-  all five? The hypothesis is not ALL n points cocircular. Four outer
-  cocircular is allowed. Triples of outer points: C(4,3)=4 triples share the
-  same circle; triples with interior point: 4 more circles. Total 5.
+Values, n = 4, 5, ...:   3, 5, 8, 11, 17, 25, 33, 41, 51, 61, 73, ...
+For n >= 9:              f(n) = 1 + C(n-1, 2) - floor((n-1)/2).
+
+What this script checks, and what it does not.
+
+* Upper bounds, n = 4..13: for each n an explicit set of integer points is given and its circles are counted
+  in exact integer arithmetic (`count_circles`).  This proves f(n) <= KNOWN[n].
+* Lower bound, n = 4, by hand: four admissible points have at most one collinear triple.  If a, b, c are
+  collinear, the triples abd, acd, bcd give three circles, and two of them coinciding would put the collinear
+  points a, b, c on a circle.  If no triple is collinear, two of the four triples on a common circle would make
+  all four points concyclic; so there are four circles.  Hence f(4) = 3.
+* Lower bounds, n >= 5: NOT checked here.  They are taken from the literature:
+  n = 5, 6 and f(7) >= 10 are classical (Jucovič); the remaining small cases and the formula for n >= 9 are in
+  S. Cambie, D. Paliy, R. Wrona, "Short proofs for the minimum number of determined circles",
+  arXiv:2610.18918, and L. Wang, "Circles determined by planar point sets", arXiv:2608.19844;
+  n > 393 is due to Elliott (1967) with the correction by Purdy and Smith.
+
+The witnesses for n = 6, 7, 8 are taken from the erdosproblems.com thread on problem 506 and from the comments
+to issue #297 (the 8-point set is R. Wrona's, scaled to integers).  For n >= 9 the witness is n-1 points on a
+circle, as many as possible in antipodal pairs, together with the centre.
 """
 from __future__ import annotations
 
-KNOWN = {
-    4: 4,
-    5: 5,
+from itertools import combinations
+from math import comb
+
+KNOWN = {4: 3, 5: 5, 6: 8, 7: 11, 8: 17, 9: 25, 10: 33, 11: 41, 12: 51, 13: 61}
+
+# twelve integer points on the circle x^2 + y^2 = 25, listed in antipodal pairs
+_CIRCLE = [(5, 0), (-5, 0), (0, 5), (0, -5), (3, 4), (-3, -4), (4, 3), (-4, -3), (3, -4), (-3, 4), (4, -3), (-4, 3)]
+
+WITNESSES = {
+    4: [(0, 0), (1, 0), (2, 0), (0, 1)],                                             # three collinear points and one more
+    5: [(1, 0), (-1, 0), (0, 1), (0, -1), (0, 0)],                                   # a square and its centre
+    6: [(0, 0), (25, 0), (-15, 0), (-15, -20), (5, -10), (9, 12)],
+    7: [(0, 0), (175, 0), (-225, 300), (-225, -300), (-225, 0), (63, 84), (63, -84)],
+    8: [(0, 0), (15, 0), (5, 0), (10, 0), (10, 5), (6, 3), (5, 5), (9, 3)],
+    **{n: _CIRCLE[: n - 1] + [(0, 0)] for n in range(9, 14)},
 }
 
 
+def formula(n: int) -> int:
+    """The value of f(n) for n >= 9."""
+    return 1 + comb(n - 1, 2) - (n - 1) // 2
+
+
+def collinear(a, b, c) -> bool:
+    return (b[0] - a[0]) * (c[1] - a[1]) == (b[1] - a[1]) * (c[0] - a[0])
+
+
+def concyclic_or_collinear(a, b, c, d) -> bool:
+    """True iff the four points lie on one circle or one line (the 4x4 determinant with rows x^2+y^2, x, y, 1)."""
+    rows = [(p[0] - d[0], p[1] - d[1]) for p in (a, b, c)]
+    m = [(x * x + y * y, x, y) for x, y in rows]
+    det = (m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1])
+           - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0])
+           + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]))
+    return det == 0
+
+
+def circles(points) -> list[frozenset]:
+    """The circles through at least three of the points, each as the set of indices of the points on it."""
+    n = len(points)
+    assert len(set(points)) == n
+    found, seen = [], set()
+    for t in combinations(range(n), 3):
+        if t in seen or collinear(*(points[i] for i in t)):
+            continue
+        on = [i for i in range(n) if i in t or concyclic_or_collinear(*(points[j] for j in t), points[i])]
+        seen.update(combinations(on, 3))
+        found.append(frozenset(on))
+    return found
+
+
+def admissible(points) -> bool:
+    """Not all on a line and not all on a circle."""
+    n = len(points)
+    if all(collinear(points[0], points[1], p) for p in points[2:]):
+        return False
+    return not any(len(c) == n for c in circles(points))
+
+
+def count_circles(points) -> int:
+    return len(circles(points))
+
+
 def known_min_circles(n: int) -> int | None:
-    return KNOWN.get(n)
+    if n in KNOWN:
+        return KNOWN[n]
+    return formula(n) if n >= 9 else None
 
 
 if __name__ == "__main__":
-    for n, v in sorted(KNOWN.items()):
-        print(n, v)
+    for n, pts in sorted(WITNESSES.items()):
+        assert admissible(pts)
+        print(n, KNOWN[n], "witness has", count_circles(pts), "circles")
