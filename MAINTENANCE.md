@@ -117,7 +117,7 @@ Items parked with a reason. `triage.py` reports anything written **#N** here as
 | item | state |
 | --- | --- |
 | **#479** (620 → solved) | Waiting for the problem page to cite arXiv:2607.16118. |
-| **#553** (985 → proved) | Waiting for the page; the argument uses Alpöge's proof of GRH for Dirichlet L-functions. |
+| **#553** (985 → proved) | Waiting only for the problem page. The maintainer accepts Alpöge's proof of GRH for Dirichlet L-functions (2026-11-30), so the argument (McGown–Treviño–Trudgian 2016 under GRH, plus a finite check for p ≤ 2791) is not in question; merge once the page reflects it. |
 | **#570** (742 → proved) | Waiting for the page to cite the Das–Fox preprint. |
 | **#562** (20, 114) | Waiting for formal-conjectures to link the proofs; asked to drop the note on 634. |
 | **#549** (700) | Data change fine; asked the author to remove the stray `oeis_scan.py`. |
