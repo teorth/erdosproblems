@@ -61,3 +61,19 @@ def test_palomar_check_needs_an_id_and_is_offline_safe():
     ok, note = triage.palomar_check(
         "1220", {"url": "https://github.com/a/b", "note": "PALOMAR-2026-09-26-000001"}, {}, True)
     assert not ok and "offline" in note
+
+
+def test_plan_acts_only_on_the_mechanical_buckets():
+    prs = [{"number": i, "kind": k, "head": "abc", "notes": []}
+           for i, k in enumerate(["OEIS", "LEAN-FC", "LANDED", "DUPLICATE",
+                                  "REVIEW", "BLOCKED", "HELD"])]
+    assert [(v, r["kind"]) for v, r in triage.plan(prs)] == [
+        ("merge", "OEIS"), ("merge", "LEAN-FC"), ("close", "LANDED"), ("close", "DUPLICATE")]
+
+
+def test_dry_run_changes_nothing():
+    steps = [("merge", {"number": 1, "kind": "OEIS", "head": "abcdef0123", "notes": []}),
+             ("close", {"number": 2, "kind": "LANDED", "head": "x", "notes": []})]
+    lines, merged = triage.apply_plan("nobody/nothing", steps, apply=False)
+    assert merged == 0 and lines == ["would merge #1 (OEIS) at abcdef01",
+                                     "would close #2 (LANDED)"]
