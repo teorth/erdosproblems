@@ -45,3 +45,19 @@ def test_same_proof_ignores_line_anchors():
 def test_report_text_cannot_ping_or_close_the_code_block():
     s = triage.safe("ping @someone ``` done")
     assert "```" not in s and "@s" not in s
+
+
+def test_issue_titles_name_their_problem():
+    for title, want in [("867: values of the maximal subset", ["867"]),
+                        ("Problem 531: computational record", ["531"]),
+                        ("#864: complete extremizer populations", ["864"]),
+                        ("Erdős problem 643 (t = 3): small values", ["643"]),
+                        ("Some problems with a theoretical attack strategy", [])]:
+        assert triage.PROB.findall(title) == want, title
+
+
+def test_palomar_check_needs_an_id_and_is_offline_safe():
+    assert triage.palomar_check("1220", {"url": "https://github.com/a/b"}, {}, False) == (False, None)
+    ok, note = triage.palomar_check(
+        "1220", {"url": "https://github.com/a/b", "note": "PALOMAR-2026-09-26-000001"}, {}, True)
+    assert not ok and "offline" in note

@@ -14,7 +14,8 @@ formal-conjectures links the same proof -- and never from the description.
   LANDED      merging it would change nothing; main already has it
   DUPLICATE   an older open PR makes the same change
   OEIS        only adds OEIS ids, each backlinking to its problem; merges and validates
-  LEAN-FC     only sets formal_status, to a proof formal-conjectures links
+  LEAN-FC     only sets formal_status, to a proof formal-conjectures links or a
+              registered Palomar entry for that problem and repository
   REVIEW      needs a person: status, prize, tags, comments, code, or an OEIS
               id without a backlink, a Lean link formal-conjectures lacks, ...
   BLOCKED     draft, conflicting, failing validation, or stray files
@@ -144,6 +145,44 @@ def fetch_fc(dest):
     return code == 0
 
 
+PALOMAR_ID = re.compile(r"PALOMAR-\d{4}-\d\d-\d\d-\d{6}")
+PALOMAR_DATA = "https://data.palomar-registry.org"
+
+
+def palomar_check(number, fs, cache, offline):
+    """Whether the new formal_status of problem `number` is backed by a
+    registered Palomar entry: one named in its url or note, with status
+    'registered', whose title names the problem, and whose source repository
+    is the one the url links (or the url is the entry itself).  Checked at the
+    registry, never from the PR's text.  Returns (ok, note)."""
+    url, note = (fs or {}).get("url", "") or "", (fs or {}).get("note", "") or ""
+    ids = sorted(set(PALOMAR_ID.findall(url + " " + note)))
+    if not ids:
+        return False, None
+    if offline:
+        return False, "Palomar %s not checked (offline)" % ", ".join(ids)
+    for pid in ids:
+        if pid not in cache:
+            code, text = http_get("%s/versions/%s.json" % (PALOMAR_DATA, pid))
+            entry, repo = None, None
+            try:
+                entry = json.loads(text)["entries"][-1] if code == 200 else None
+                if entry:
+                    c2, t2 = http_get("%s/%s" % (PALOMAR_DATA, entry["path"]))
+                    repo = (json.loads(t2).get("source") or {}).get("repository") if c2 == 200 else None
+            except (ValueError, KeyError, IndexError, TypeError):
+                entry = None
+            cache[pid] = (entry, repo)
+        entry, repo = cache[pid]
+        if not entry or entry.get("status") != "registered":
+            continue
+        if not re.search(r"(?<!\d)%s(?!\d)" % number, entry.get("title", "")):
+            continue
+        if pid in url or (repo and repo.lower() in url.lower()):
+            return True, "Palomar %s registered" % pid
+    return False, "Palomar %s: not registered, wrong problem, or url does not match" % ", ".join(ids)
+
+
 def same_proof(a, b):
     """Two proof URLs name the same file at the same commit (line anchors aside)."""
     strip = lambda u: u.split("#", 1)[0].rstrip("/")
@@ -231,7 +270,7 @@ def triage_prs(repo, main_text, main_db, fc, offline, held):
     prs = gh_json(["pr", "list", "--repo", repo, "--state", "open", "--limit", "200",
                    "--json", "number,title,author,isDraft,mergeable,files,createdAt,"
                              "updatedAt,statusCheckRollup"]) or []
-    oeis_cache, page_cache, seen = {}, {}, {}
+    oeis_cache, page_cache, palomar_cache, seen = {}, {}, {}, {}
     out = []
     for p in sorted(prs, key=lambda p: p["number"]):
         n = p["number"]
@@ -289,17 +328,25 @@ def triage_prs(repo, main_text, main_db, fc, offline, held):
         if fields == {"formal_status"} and data_only:
             lean_ok = True
             for k, ch in changes.items():
-                url = (ch["formal_status"][1] or {}).get("url", "")
+                fs = ch["formal_status"][1] or {}
+                url = fs.get("url", "")
                 rec = fc.get(k)
+                if rec and rec["urls"] and rec["complete"] and any(
+                        same_proof(url, u) for u in rec["urls"]):
+                    continue                                   # formal-conjectures links it
+                ok, pnote = palomar_check(k, fs, palomar_cache, offline)
+                if ok:
+                    r["notes"].append("%s: %s" % (k, pnote))
+                    continue                                   # a registered Palomar entry
+                lean_ok = False
                 if not rec or not rec["urls"]:
-                    lean_ok = False
                     r["notes"].append("%s: formal-conjectures links no proof" % k)
                 elif not rec["complete"]:
-                    lean_ok = False
                     r["notes"].append("%s: formal-conjectures links only some main theorems" % k)
-                elif not any(same_proof(url, u) for u in rec["urls"]):
-                    lean_ok = False
+                else:
                     r["notes"].append("%s: PR url differs from formal-conjectures' link" % k)
+                if pnote:
+                    r["notes"].append("%s: %s" % (k, pnote))
         if "informal_status" in fields and not offline:
             for k, ch in changes.items():
                 if "informal_status" in ch:
@@ -351,7 +398,7 @@ def triage_prs(repo, main_text, main_db, fc, offline, held):
 
 # ------------------------------------------------------------- issue triage
 
-PROB = re.compile(r"(?:\b[Pp]roblems?\s*#?|Erd(?:ő|o)s\s+(?:[Pp]roblem\s*)?#?|^#)(\d{1,4})\b")
+PROB = re.compile(r"(?:\b[Pp]roblems?\s*#?|Erd(?:ő|o)s\s+(?:[Pp]roblem\s*)?#?|^#|^(?=\d{1,4}:))(\d{1,4})\b")
 
 
 def triage_issues(repo, main_db, held):
@@ -431,7 +478,7 @@ MEANING = {
     "LANDED": "merging changes nothing; close as superseded",
     "DUPLICATE": "an older open PR makes the same change",
     "OEIS": "OEIS ids only, each backlinks to its problem; merges and validates",
-    "LEAN-FC": "formal_status only, matching formal-conjectures' proof link",
+    "LEAN-FC": "formal_status only, linked by formal-conjectures or a registered Palomar entry",
     "REVIEW": "needs a person",
     "BLOCKED": "draft, conflict, failing validation/CI, or stray files",
     "HELD": "parked in MAINTENANCE.md",
