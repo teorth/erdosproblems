@@ -22283,7 +22283,7 @@
   forum:
     posts: 4
     proof_claims: 2
-  oeis: ["possible"]
+  oeis: ["A403237", "A403238"]
   tags: ["graph theory", "ramsey theory"]
 
 - number: "1183"
