@@ -10,6 +10,9 @@ on:
     types:
       - completed
     branches: [main]
+  # Started by the maintenance pass after it merges: merges made with a
+  # workflow's own token do not trigger the push event above.
+  workflow_dispatch:
 
 permissions:
   contents: write

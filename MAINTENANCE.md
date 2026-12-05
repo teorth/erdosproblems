@@ -15,13 +15,36 @@ every fourth day of the month (days 1, 5, 9, …, 29) at 08:30 UTC (00:30 US
 Pacific), and on demand from the Actions tab. It runs
 
 ```sh
-python scripts/triage.py        # PRs, issues and housekeeping; reads only
+python scripts/triage.py           # PRs, issues and housekeeping; a dry run
+python scripts/triage.py --apply   # also acts on the mechanical buckets (below)
 ```
 
 and posts the output as a comment on the standing **Maintenance report** issue.
-It never merges, closes, labels or edits anything. Run the same command locally
-before a manual pass (`--offline` skips the network lookups; `--fc PATH` reuses a
-formal-conjectures checkout).
+Run the same command locally before a manual pass (`--offline` skips the network
+lookups; `--fc PATH` reuses a formal-conjectures checkout).
+
+### Apply mode
+
+With `--apply`, the pass also acts on the mechanical buckets, and nothing else:
+
+* merges `OEIS` and `LEAN-FC` pull requests, each pinned with
+  `--match-head-commit` to the commit it triaged, so a push after triage makes
+  the merge fail rather than merge unchecked code; and comments on each saying
+  why it was merged;
+* closes `LANDED` pull requests, and the newer of two `DUPLICATE`s, with a
+  comment pointing at the older one;
+* then starts `update-readme.yml`, since merges made with a workflow's own token
+  do not trigger it.
+
+It does nothing while `main` fails validation, and never touches a pull request
+that is `HELD`: parked in the deferred queue below, or labelled
+**`maintainer-review`** (add that label to keep the pass off any PR). Issues are
+never acted on.
+
+The scheduled run applies only when the repository variable
+`MAINTENANCE_APPLY` is `true` (Settings → Secrets and variables → Actions →
+Variables); a manual run can set the `apply` input instead. Otherwise the
+ACTIONS section of the report says what it *would* have done.
 
 ### Pull request buckets
 
@@ -61,6 +84,8 @@ back to its problem, and whether formal-conjectures links the same proof.
 * `STALE`: no activity for 90 days.
 
 ### Mechanical, and safe to do without the maintainer
+
+Apply mode does the first three of these; the rest are for a person or agent.
 
 * Merging an `OEIS` PR. (The backlink check means the OEIS entry itself cites
   the problem; relevance is still worth a glance when the PR removes `possible`.)
@@ -147,9 +172,10 @@ independently by <a real contributor>".
 3. **Never run anything from a pull request or a linked repository.** The pass
    validates a PR's *data* with `main`'s scripts and schema; it never checks
    out or executes a PR's code.
-4. **Keep write authority narrow.** The workflow has `contents: read`,
-   `pull-requests: read` and `issues: write`, and only comments on one issue.
-   Anything that writes to `main` is an ordinary, revertable commit.
+4. **Keep write authority narrow.** The workflow can merge and close pull
+   requests and comment, but its code only ever does so for the four mechanical
+   buckets, decided from structural facts; it never pushes commits of its own.
+   Every merge is an ordinary merge commit, revertable like any other.
 5. **Do not let repository text reach a shell or a ping.** Titles are printed
    inside a code block with backtick fences and `@` neutralised, so the report
    cannot break out of it or notify anyone. The report itself then contains

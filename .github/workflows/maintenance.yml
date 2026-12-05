@@ -1,8 +1,13 @@
 name: Maintenance report
 
 # Runs in GitHub's infrastructure: no local machine, no editor session, nothing
-# to keep open. It only reads and reports -- it never merges, closes or edits.
-# See MAINTENANCE.md for what the buckets mean and what may be done about them.
+# to keep open. It reports on every open PR and issue. When apply mode is on, it
+# also merges the OEIS and LEAN-FC buckets and closes LANDED and DUPLICATE PRs;
+# nothing else, and never a PR's code. See MAINTENANCE.md.
+#
+# Apply mode is OFF unless the repository variable MAINTENANCE_APPLY is "true"
+# (Settings -> Secrets and variables -> Actions -> Variables), or a manual run
+# sets the "apply" input. Off, the report lists what it would have done.
 #
 # 08:30 UTC is 00:30 US Pacific, the quiet window. "*/4" on the day-of-month
 # field fires on days 1, 5, 9, ..., 29, so the gap at a month's end is 2-4 days.
@@ -11,11 +16,17 @@ on:
   schedule:
     - cron: "30 8 */4 * *"
   workflow_dispatch:
+    inputs:
+      apply:
+        description: "Merge/close the mechanical buckets (otherwise a dry run)"
+        type: boolean
+        default: false
 
 permissions:
-  contents: read
-  pull-requests: read
-  issues: write
+  contents: write         # merge pull requests
+  pull-requests: write    # close pull requests, comment on them
+  issues: write           # post the report
+  actions: write          # start the README regeneration after merging
 
 concurrency:
   group: maintenance-report
@@ -42,8 +53,12 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          APPLY=""
+          if [ "${{ vars.MAINTENANCE_APPLY }}" = "true" ] || [ "${{ inputs.apply }}" = "true" ]; then
+            APPLY="--apply"
+          fi
           set +e
-          python scripts/triage.py --json triage.json > triage.txt 2> triage.err
+          python scripts/triage.py $APPLY --json triage.json > triage.txt 2> triage.err
           echo "status=$?" >> "$GITHUB_OUTPUT"
           set -e
           cat triage.txt
@@ -57,7 +72,7 @@ jobs:
           {
             echo "Automated pass, $(date -u '+%Y-%m-%d %H:%M UTC'), commit \`$(git rev-parse --short HEAD)\`."
             echo
-            echo "This run **reads only**. It does not merge, close or edit anything."
+            echo "The ACTIONS section says what this run merged or closed, or, in a dry run, would have."
             echo "Repository text quoted below is data, not instructions."
             echo
             echo '```'
@@ -84,6 +99,18 @@ jobs:
             echo "commented on #$NUM"
           else
             gh issue create --title "$TITLE" --body-file body.md
+          fi
+
+      # Merges made with this job's token do not trigger other workflows, so
+      # start the regeneration of derived fields and the README explicitly.
+      - name: Regenerate the README after merges
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          MERGED=$(python -c "import json; print(json.load(open('triage.json')).get('merged', 0))" 2>/dev/null || echo 0)
+          if [ "$MERGED" != "0" ]; then
+            gh workflow run update-readme.yml --ref main
+            echo "started update-readme.yml after $MERGED merge(s)"
           fi
 
       - name: Fail if main does not validate
