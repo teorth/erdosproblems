@@ -12569,7 +12569,12 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-08-12"
+    url: "https://github.com/umaia1234/agentic-conjectures/blob/1e29723fee8bad1066f276c37ca022c4454937df/problems/erdos-671/upstream/Erdos671.public.lean#L2798-L2806"
+    note: "Liam Price's Erdos671.erdos_671 answers both questions (QuietMethod's Mathlib
+      v4.33.1 adaptation also builds cleanly). Statement formalisation under review in
+      google-deepmind/formal-conjectures#7997; informal status remains open pending human review."
   status:
     state: "open"
     last_update: "2025-08-31"
