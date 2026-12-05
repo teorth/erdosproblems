@@ -30,8 +30,8 @@ There are 1221 problems in total, of which
 - [1028](https://teorth.github.io/erdosproblems/?formalized=yes) have their *statements* formalized in [Lean](https://lean-lang.org/) in the [Formal Conjectures Repository](https://github.com/google-deepmind/formal-conjectures).
 - [407](https://teorth.github.io/erdosproblems/?oeis=linked) have been linked to 541 distinct [OEIS](https://oeis.org/) sequences, with a total of 632 links created.
   - 165 of these OEIS sequences were added since the creation of this database (A387000 onwards).
-- [270](https://teorth.github.io/erdosproblems/?oeis=possible) are potentially related to an [OEIS](https://oeis.org/) sequence not already listed.
-  - 196 of these problems are not currently linked to any existing [OEIS](https://oeis.org/) sequence.
+- [268](https://teorth.github.io/erdosproblems/?oeis=possible) are potentially related to an [OEIS](https://oeis.org/) sequence not already listed.
+  - 194 of these problems are not currently linked to any existing [OEIS](https://oeis.org/) sequence.
 - 0 have a related sequence currently being submitted to the [OEIS](https://oeis.org/).
-- [1](https://teorth.github.io/erdosproblems/?oeis=inprogress) have a related sequence whose generation is currently in progress.
+- [3](https://teorth.github.io/erdosproblems/?oeis=inprogress) have a related sequence whose generation is currently in progress.
 <!-- STATS:END -->
