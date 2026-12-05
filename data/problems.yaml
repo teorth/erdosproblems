@@ -16420,10 +16420,11 @@
   status:
     state: "open"
     last_update: "2025-08-31"
-  oeis: ["possible"]
+  oeis: ["in progress"]
   formalized:
     state: "yes"
     last_update: "2026-07-02"
+  comments: "primitive saturation game"
   forum:
     posts: 36
     proof_claims: 2
