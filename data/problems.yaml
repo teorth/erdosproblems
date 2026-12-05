@@ -2029,8 +2029,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/111.lean, erdos_111)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-04"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -2163,8 +2163,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/118.lean, erdos_118)."
   status:
-    state: "disproved"
-    last_update: "2025-08-31"
+    state: "disproved (Lean)"
+    last_update: "2026-12-04"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -3214,8 +3214,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/173.lean, erdos_173)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-04"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -4694,8 +4694,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/252.lean, erdos_252)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-04"
   oeis: ["A227988", "A227989", "A307036", "A359060", "possible"]
   formalized:
     state: "yes"
@@ -7662,8 +7662,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/408.lean, erdos_408.parts.i, erdos_408.parts.ii)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-04"
   oeis: ["A049108"]
   formalized:
     state: "yes"
@@ -12064,8 +12064,8 @@
       (FormalConjectures/ErdosProblems/643.lean, erdos_643.parts.i, erdos_643.parts.ii).
       Other parts link: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-23-000012&version=1."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-04"
   oeis: ["A006855", "possible"]
   formalized:
     state: "yes"
@@ -16588,8 +16588,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/881.lean, erdos_881)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-04"
   oeis: ["N/A"]
   formalized:
     state: "yes"
