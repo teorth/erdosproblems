@@ -15678,7 +15678,9 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/Frostbyrne/erdos-lean/blob/d73cb75e956fa29b015696cdd0172cf0d1406ed0/ErdosLean/Erdos833.lean"
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -15694,7 +15696,9 @@
     state: "solved"
     last_update: "2026-01-01"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/Frostbyrne/erdos-lean/blob/d73cb75e956fa29b015696cdd0172cf0d1406ed0/ErdosLean/Erdos834.lean"
   status:
     state: "solved"
     last_update: "2026-01-01"
