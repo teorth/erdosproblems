@@ -122,6 +122,11 @@ Settled, so they need not be reopened.
   and the `entries/<id>-vN.json` it points to, never from the PR's text.
   `triage.py` makes this check itself, from the registry, for any Palomar id in
   the PR's `url` or `note`.
+* **Only formal-conjectures and Palomar make a proof `Lean` here**, since
+  both have standards that guard against misformalization. Other proof
+  collections (such as Left to Solve, `lefttosolve2/open-math-agents`) are not
+  grounds for `formal_status: Lean`, but may supply the `url` for an entry that
+  is already `Lean` without one (#721, 2026-12-07).
 * **A partial formalization is not a formalized solution.** If the Lean covers
   only part of what the problem asks, `formal_status` stays `unformalized`
   (#547, problem 504).
@@ -148,6 +153,8 @@ Items parked with a reason. `triage.py` reports anything written **#N** here as
 | **#562** (20, 114) | Waiting for formal-conjectures to link the proofs; asked to drop the note on 634. |
 | **#549** (700) | Data change fine; asked the author to remove the stray `oeis_scan.py`. |
 | **#366** (593) | Draft, by the author's choice. |
+| **#716** (602 → `open (Lean)`) | Left to Solve proof only; merge once formal-conjectures links it or it is registered on Palomar. |
+| **#719** (35 problems → `Lean`) | Left to Solve proofs only; its 14 link-only additions went in via #721. Hold the rest until formal-conjectures or Palomar covers them; 504 never qualifies (partial, #547). |
 | **#699** (671 → `open (Lean)`) | Lean link neither in formal-conjectures (statement under review in formal-conjectures#7997) nor registered on Palomar; merge once either is. |
 
 ## Running this unattended: the threat model
