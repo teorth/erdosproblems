@@ -12291,10 +12291,15 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-06"
+    url: "https://github.com/AlperTheKing/formal-conjectures/blob/4aaaf544b6ed0ef22580787a8d8a19e85dc49556/FormalConjectures/ErdosProblems/655.lean"
+    note: "Linked as the formal proof of erdos_655 in google-deepmind/formal-conjectures
+      (#4190): a disproof of the literal statement via the regular n-gon. The general-position
+      variant remains open; informal status left as open."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-06"
   oeis: ["possible"]
   formalized:
     state: "yes"
