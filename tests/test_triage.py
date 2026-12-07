@@ -77,3 +77,10 @@ def test_dry_run_changes_nothing():
     lines, merged = triage.apply_plan("nobody/nothing", steps, apply=False)
     assert merged == 0 and lines == ["would merge #1 (OEIS) at abcdef01",
                                      "would close #2 (LANDED)"]
+
+
+def test_both_lean_proof_tags_count_but_not_other_systems():
+    attr = '@[category research solved, formal_proof using %s at "https://x/p.lean"]'
+    assert triage.PROOF.search(attr % "lean4")
+    assert triage.PROOF.search(attr % "formal_conjectures")
+    assert not triage.PROOF.search(attr % "other_system")

@@ -107,7 +107,11 @@ def held_numbers():
 
 ATTR = re.compile(
     r"@\[(?P<attr>[^\]]*)\]\s*(?:\n\s*)*theorem\s+(?P<name>erdos_(?P<n>\d+)(?P<rest>[\w.]*))")
-PROOF = re.compile(r'formal_proof\s+using\s+lean4\s+at\s*"(?P<url>[^"]+)"')
+# Both tags are Lean: "lean4" is a standalone development, "formal_conjectures"
+# a proof written inside a fork of formal-conjectures.  "other_system" (a
+# non-Lean prover) does not count towards formal_status: Lean.
+PROOF = re.compile(
+    r'formal_proof\s+using\s+(?:lean4|formal_conjectures)\s+at\s*"(?P<url>[^"]+)"')
 
 
 def fc_main_proofs(fc_root):
