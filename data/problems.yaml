@@ -66,7 +66,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos4.erdos_4.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_4 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -1433,7 +1436,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos79.erdos_79.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_79 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -1634,6 +1640,8 @@
   formal_status:
     state: "Lean"
     last_update: "2026-06-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos90.erdos_90.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_90 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "disproved (Lean)"
     last_update: "2026-06-07"
@@ -3461,7 +3469,10 @@
     state: "solved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos186.erdos_186.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_186 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved"
     last_update: "2025-08-31"
@@ -4450,6 +4461,8 @@
   formal_status:
     state: "Lean"
     last_update: "2026-08-23"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos239.erdos_239.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_239 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved (Lean)"
     last_update: "2026-08-23"
@@ -4561,7 +4574,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos245.erdos_245.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_245 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -5327,6 +5343,8 @@
   formal_status:
     state: "Lean"
     last_update: "2026-08-23"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos285.erdos_285.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_285 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved (Lean)"
     last_update: "2026-08-23"
@@ -5501,7 +5519,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos294.erdos_294.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_294 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -5555,7 +5576,10 @@
     state: "solved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos297.erdos_297.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_297 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved"
     last_update: "2025-08-31"
@@ -6490,7 +6514,10 @@
     state: "solved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos346.erdos_346.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_346 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved"
     last_update: "2025-08-31"
@@ -6990,7 +7017,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos372.erdos_372.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_372 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -7208,6 +7238,8 @@
   formal_status:
     state: "Lean"
     last_update: "2026-08-24"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos384.erdos_384.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_384 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved (Lean)"
     last_update: "2026-08-24"
@@ -7601,6 +7633,8 @@
   formal_status:
     state: "Lean"
     last_update: "2026-08-24"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos405.erdos_405.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_405 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved (Lean)"
     last_update: "2026-08-24"
@@ -8130,6 +8164,8 @@
   formal_status:
     state: "Lean"
     last_update: "2026-02-24"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos433.erdos_433.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_433 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved (Lean)"
     last_update: "2026-02-24"
@@ -9036,6 +9072,8 @@
   formal_status:
     state: "Lean"
     last_update: "2025-12-01"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos481.erdos_481.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_481 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved (Lean)"
     last_update: "2025-12-01"
@@ -9492,7 +9530,10 @@
     state: "solved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos504.erdos_504.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_504 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved"
     last_update: "2025-08-31"
@@ -10347,7 +10388,10 @@
     state: "disproved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos549.erdos_549.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_549 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "disproved"
     last_update: "2025-08-31"
@@ -10727,7 +10771,10 @@
     state: "proved"
     last_update: "2026-01-16"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos570.erdos_570.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_570 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2026-01-16"
@@ -10873,7 +10920,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos578.erdos_578.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_578 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -11103,7 +11153,10 @@
     state: "proved"
     last_update: "2026-01-17"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos591.erdos_591.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_591 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2026-01-17"
@@ -11246,7 +11299,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos599.erdos_599.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_599 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -11317,7 +11373,10 @@
     state: "solved"
     last_update: "2026-07-06"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos603.erdos_603.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_603 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved"
     last_update: "2026-07-06"
@@ -12236,7 +12295,10 @@
     state: "proved"
     last_update: "2026-01-17"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos652.erdos_652.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_652 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2026-01-17"
@@ -12310,7 +12372,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos656.erdos_656.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_656 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -12367,6 +12432,8 @@
   formal_status:
     state: "Lean"
     last_update: "2026-01-14"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos659.erdos_659.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_659 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved (Lean)"
     last_update: "2026-01-14"
@@ -13028,6 +13095,8 @@
   formal_status:
     state: "Lean"
     last_update: "2026-05-06"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos694.erdos_694.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_694 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved (Lean)"
     last_update: "2026-05-06"
@@ -13065,6 +13134,8 @@
   formal_status:
     state: "Lean"
     last_update: "2026-05-11"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos696.erdos_696.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_696 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved (Lean)"
     last_update: "2026-05-11"
@@ -13453,6 +13524,8 @@
   formal_status:
     state: "Lean"
     last_update: "2026-06-21"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos716.erdos_716.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_716 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved (Lean)"
     last_update: "2026-06-21"
@@ -14229,6 +14302,8 @@
   formal_status:
     state: "Lean"
     last_update: "2026-03-15"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos756.erdos_756.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_756 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved (Lean)"
     last_update: "2026-03-15"
@@ -14512,7 +14587,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos771.erdos_771.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_771 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -14933,6 +15011,8 @@
   formal_status:
     state: "Lean"
     last_update: "2025-08-31"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos793.erdos_793.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_793 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved (Lean)"
     last_update: "2025-08-31"
@@ -15062,7 +15142,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos800.erdos_800.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_800 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -15662,7 +15745,10 @@
     state: "disproved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos832.erdos_832.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_832 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "disproved"
     last_update: "2025-08-31"
@@ -15678,7 +15764,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos833.erdos_833.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_833 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-08-31"
@@ -16606,7 +16695,10 @@
     state: "solved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos882.erdos_882.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_882 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved"
     last_update: "2025-08-31"
@@ -16995,7 +17087,10 @@
     state: "proved"
     last_update: "2025-10-14"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos903.erdos_903.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_903 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-10-14"
@@ -18802,7 +18897,10 @@
     state: "proved"
     last_update: "2025-09-07"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos999.erdos_999.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_999 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-09-07"
@@ -18914,7 +19012,10 @@
     state: "solved"
     last_update: "2025-09-09"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos1005.erdos_1005.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1005 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved"
     last_update: "2025-09-09"
@@ -19292,7 +19393,10 @@
     state: "solved"
     last_update: "2025-09-12"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos1024.erdos_1024.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1024 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved"
     last_update: "2025-09-12"
@@ -19330,6 +19434,8 @@
   formal_status:
     state: "Lean"
     last_update: "2025-12-12"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos1026.erdos_1026.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1026 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved (Lean)"
     last_update: "2025-12-12"
@@ -20056,7 +20162,10 @@
     state: "proved"
     last_update: "2025-12-12"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos1064.erdos_1064.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1064 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2025-12-12"
@@ -20147,7 +20256,10 @@
     state: "solved"
     last_update: "2025-10-05"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/4b7cf0041cbc4a0c3e8274dbe81208c7b68287f4/proofs/Erdos1069.erdos_1069.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1069 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved"
     last_update: "2025-10-05"
@@ -20333,7 +20445,10 @@
     state: "solved"
     last_update: "2025-10-14"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/4b7cf0041cbc4a0c3e8274dbe81208c7b68287f4/proofs/Erdos1079.erdos_1079.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1079 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved"
     last_update: "2025-10-14"
@@ -20370,7 +20485,10 @@
     state: "disproved"
     last_update: "2025-10-14"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos1081.erdos_1081.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1081 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "disproved"
     last_update: "2025-10-14"
@@ -21012,7 +21130,10 @@
     state: "solved"
     last_update: "2025-12-29"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos1115.erdos_1115.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1115 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "solved"
     last_update: "2025-12-29"
@@ -21488,7 +21609,10 @@
     state: "disproved"
     last_update: "2026-01-24"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos1140.erdos_1140.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1140 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "disproved"
     last_update: "2026-01-24"
@@ -21945,7 +22069,10 @@
     state: "proved"
     last_update: "2026-01-23"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos1164.erdos_1164.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1164 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2026-01-23"
@@ -21981,7 +22108,10 @@
     state: "proved"
     last_update: "2026-01-23"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos1166.erdos_1166.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1166 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "proved"
     last_update: "2026-01-23"
@@ -22582,7 +22712,10 @@
     state: "disproved"
     last_update: "2026-04-24"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-07"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos1198.erdos_1198.lean"
+    note: "Lean proof of the formal-conjectures statement erdos_1198 merged in Left to Solve (lefttosolve2/open-math-agents), kernel-checked there against formal-conjectures commit 9097e2f9."
   status:
     state: "disproved"
     last_update: "2026-04-24"
