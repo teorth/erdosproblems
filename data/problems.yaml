@@ -18774,7 +18774,12 @@
     state: "open"
     last_update: "2025-09-07"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-09"
+    url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007&version=1"
+    note: "Palomar entry PALOMAR-2026-12-09-000007 proves the negation of erdos_995 in
+      formal-conjectures (#9822). Not yet digested by a human reader, so the informal
+      status remains open."
   status:
     state: "open"
     last_update: "2025-09-07"
