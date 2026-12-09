@@ -3915,7 +3915,11 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-09"
+    url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000062"
+    note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
+      (FormalConjectures/ErdosProblems/210.lean, erdos_210.parts.i, erdos_210.parts.ii)."
   status:
     state: "proved"
     last_update: "2025-08-31"
