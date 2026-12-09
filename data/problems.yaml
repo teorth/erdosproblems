@@ -2781,7 +2781,7 @@
   status:
     state: "proved (Lean)"
     last_update: "2026-03-31"
-  oeis: ["possible"]
+  oeis: ["A403216"]
   formalized:
     state: "yes"
     last_update: "2026-08-03"
