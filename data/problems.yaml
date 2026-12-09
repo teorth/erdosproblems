@@ -23069,8 +23069,8 @@
     state: "open (Lean)"
     last_update: "2026-09-26"
   formalized:
-    state: "no"
-    last_update: "2026-09-12"
+    state: "yes"
+    last_update: "2026-12-09"
   forum:
     proof_claims: 1
   oeis: ["N/A"]
