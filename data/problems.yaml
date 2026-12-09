@@ -3921,8 +3921,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/210.lean, erdos_210.parts.i, erdos_210.parts.ii)."
   status:
-    state: "proved"
-    last_update: "2025-08-31"
+    state: "proved (Lean)"
+    last_update: "2026-12-09"
   oeis: ["A003034"]
   formalized:
     state: "yes"
@@ -9917,12 +9917,13 @@
     state: "Lean"
     last_update: "2026-12-09"
     url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000027&version=1"
-    note: "Palomar entry PALOMAR-2026-12-09-000027 proves the sharp upper envelope and
-      exact deterministic constant lower envelope for erdos_524 in formal-conjectures
-      (#9925). Not yet digested by a human reader, so the informal status remains open."
+    note: "Palomar entry PALOMAR-2026-12-09-000027 proves the sharp upper envelope
+      and exact deterministic constant lower envelope for erdos_524 in formal-conjectures
+      (#9925). Not yet digested by a human reader, so the informal status remains
+      open."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-09"
   oeis: ["N/A"]
   formalized:
     state: "no"
@@ -18796,12 +18797,12 @@
     state: "Lean"
     last_update: "2026-12-09"
     url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007&version=1"
-    note: "Palomar entry PALOMAR-2026-12-09-000007 proves the negation of erdos_995 in
-      formal-conjectures (#9822). Not yet digested by a human reader, so the informal
+    note: "Palomar entry PALOMAR-2026-12-09-000007 proves the negation of erdos_995
+      in formal-conjectures (#9822). Not yet digested by a human reader, so the informal
       status remains open."
   status:
-    state: "open"
-    last_update: "2025-09-07"
+    state: "open (Lean)"
+    last_update: "2026-12-09"
   formalized:
     state: "yes"
     last_update: "2026-09-27"
