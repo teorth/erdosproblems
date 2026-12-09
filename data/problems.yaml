@@ -21128,8 +21128,8 @@
     state: "solved"
     last_update: "2025-12-29"
   formalized:
-    state: "no"
-    last_update: "2025-09-28"
+    state: "yes"
+    last_update: "2026-12-09"
   oeis: ["N/A"]
   tags: ["analysis"]
 
