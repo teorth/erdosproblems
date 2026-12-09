@@ -16376,7 +16376,7 @@
   status:
     state: "disproved (Lean)"
     last_update: "2026-04-07"
-  oeis: ["in progress"]
+  oeis: ["A403276"]
   formalized:
     state: "yes"
     last_update: "2026-08-04"
