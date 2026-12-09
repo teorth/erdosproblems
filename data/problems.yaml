@@ -6150,7 +6150,7 @@
   status:
     state: "open"
     last_update: "2025-08-31"
-  oeis: ["A384927", "A398582"]
+  oeis: ["A384927", "A398582", "A398691"]
   formalized:
     state: "no"
     last_update: "2025-08-31"
