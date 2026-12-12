@@ -5509,8 +5509,8 @@
     last_update: "2026-10-16"
   oeis: ["A400352"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-12"
   forum:
     posts: 5
   comments: "ambiguous statement"
