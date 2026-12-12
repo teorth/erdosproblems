@@ -9926,8 +9926,8 @@
     last_update: "2026-12-09"
   oeis: ["N/A"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-12"
   forum:
     posts: 11
   tags: ["analysis", "probability", "polynomials"]
