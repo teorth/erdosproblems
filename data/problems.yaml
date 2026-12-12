@@ -11340,7 +11340,11 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-06"
+    url: "https://github.com/lefttosolve2/open-math-agents/blob/e90e2dd38f5703363867b4513dd989812707dab3/proofs/Erdos602.erdos_602.lean"
+    note: "AI-generated proof of erdos_602 from formal-conjectures (commit 9097e2f9), in ZFC,
+      without CH or MA; axioms propext, Classical.choice, Quot.sound. Not reviewed by a human expert."
   status:
     state: "open"
     last_update: "2025-08-31"
