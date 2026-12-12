@@ -20989,11 +20989,17 @@
     state: "open"
     last_update: "2025-12-07"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-12"
+    url: "https://github.com/ben-cresswell4-crypto/erdos-1110/blob/4c889214cbaad7d085bdf2564ce9f07e040a1dc6/Companion.lean#L1983"
     note: >-
-      Lean formalization contribution by Collin Yuanjie Ren (AI-assisted): Erdős–Lewin
-      representability for the pair {2,3}; other-pair questions remain open. Proof
-      and reproduction:
+      Ben Cresswell with OpenAI Codex (Lean 4.36.0). ErdosLewin.full_problem
+      gives the exact natural densities for all coprime bases greater than 1
+      and, outside {2,3}, an infinite pairwise coprime family of non-representable
+      integers that pass every congruence test. Yu and Chen, followed by
+      Kamegai, proved the pairwise coprimality result without the congruence
+      condition.
+      Collin Yuanjie Ren's earlier AI-assisted Lean proof for {2,3} is at
       https://github.com/CollinYuanjieRen/awards/blob/7cdb528bc75feb914a308915a4fce0c912be710f/submissions/jsp-000921-cyr/README.md
   status:
     state: "open"
