@@ -7612,8 +7612,8 @@
     last_update: "2025-08-31"
   oeis: ["N/A"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-12"
   forum:
     posts: 7
   tags: ["number theory", "factorials"]
@@ -8145,8 +8145,8 @@
     last_update: "2025-08-31"
   oeis: ["N/A"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-12"
   forum:
     posts: 1
   tags: ["number theory"]
@@ -8511,8 +8511,8 @@
     last_update: "2025-08-31"
   oeis: ["A386620"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-12"
   forum:
     posts: 6
   tags: ["number theory"]
@@ -8677,8 +8677,8 @@
     last_update: "2025-08-31"
   oeis: ["N/A"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-12"
   forum:
     posts: 22
   comments: "ambiguous statement"
@@ -8881,8 +8881,8 @@
     last_update: "2025-08-31"
   oeis: ["possible"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-12"
   forum:
     posts: 2
   tags: ["number theory"]
@@ -10886,8 +10886,8 @@
     last_update: "2025-08-31"
   oeis: ["A402951"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-12"
   tags: ["graph theory", "turan number"]
 
 - number: "577"
@@ -11049,8 +11049,8 @@
     last_update: "2025-08-31"
   oeis: ["A402994", "possible"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-12"
   tags: ["graph theory", "cycles"]
 
 - number: "586"
@@ -14718,8 +14718,8 @@
     last_update: "2025-08-31"
   oeis: ["N/A"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-12"
   forum:
     posts: 1
     proof_claims: 2
