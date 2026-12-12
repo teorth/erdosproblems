@@ -17654,7 +17654,10 @@
     state: "open"
     last_update: "2025-09-04"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-12"
+    url: "https://github.com/steven-khimba/open-math-agents/blob/664375fa9f0f4bbfc7c2a5c54caa1a6a4270cef3/research/Erdos935/All935.lean"
+    note: "Parts (i) and (iii) use OpenAI's Lean proof of abc. Part (ii) adapts Daniel Veljjanoski's Pell proof."
   status:
     state: "open"
     last_update: "2025-09-04"
