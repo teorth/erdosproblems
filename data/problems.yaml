@@ -11564,7 +11564,7 @@
   status:
     state: "open"
     last_update: "2025-08-31"
-  oeis: ["A400809", "A400627"]
+  oeis: ["A400809", "A400627", "A400628"]
   formalized:
     state: "yes"
     last_update: "2026-10-12"
