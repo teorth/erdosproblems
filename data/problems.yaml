@@ -6023,8 +6023,8 @@
     last_update: "2025-08-31"
   oeis: ["A072207"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-14"
   forum:
     posts: 2
     proof_claims: 4
@@ -6310,8 +6310,8 @@
     last_update: "2025-08-31"
   oeis: ["N/A"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-14"
   forum:
     posts: 2
   tags: ["number theory", "additive combinatorics"]
