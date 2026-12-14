@@ -22225,6 +22225,7 @@
   forum:
     posts: 2
   oeis: ["N/A"]
+  comments: "parts 2-4 formalized (Lean)"
   tags: ["set theory", "ramsey theory"]
 
 - number: "1173"
