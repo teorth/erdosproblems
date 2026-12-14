@@ -38,7 +38,7 @@ determines a circle and the minimum, here f_nc(n), is larger:
 * Upper bounds, n = 4..13: checked here in the same way (`WITNESSES_NC`, with `no_three_collinear`).  For
   n != 8 the witness is n-1 points on a circle and one further point on none of their secants.  For n = 8 it is
   the image of the two concentric squares (+-1, +-1), (+-2, +-2) under inversion in the unit circle centred at
-  (-1, 0), scaled to integers; the squares determine 18 circles and 2 three-point lines, and the inversion turns
+  (-1, 0), scaled to integers; the squares determine 18 circles and 2 four-point lines, and the inversion turns
   these into 20 circles.  Wang gives the same construction with centre (0, 10).
 * Lower bound, n = 4: the second case of the hand argument above.
 * Lower bounds, n >= 5: NOT checked here; they are Wang's.
