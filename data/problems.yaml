@@ -8170,7 +8170,7 @@
   status:
     state: "proved (Lean)"
     last_update: "2026-02-24"
-  oeis: ["possible"]
+  oeis: ["A047838", "A183859", "possible"]
   formalized:
     state: "yes"
     last_update: "2026-09-02"
