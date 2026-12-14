@@ -159,9 +159,11 @@ PALOMAR_DATA = "https://data.palomar-registry.org"
 def palomar_check(number, fs, cache, offline):
     """Whether the new formal_status of problem `number` is backed by a
     registered Palomar entry: one named in its url or note, with status
-    'registered', whose title names the problem, and whose source repository
-    is the one the url links (or the url is the entry itself).  Checked at the
-    registry, never from the PR's text.  Returns (ok, note)."""
+    'registered', that names the problem (in its title, or as the declaration
+    erdos_N / ErdosN in its full record: combined entries and entries titled by
+    a conjecture's name do the latter), and whose source repository is the one
+    the url links (or the url is the entry itself).  Checked at the registry,
+    never from the PR's text.  Returns (ok, note)."""
     url, note = (fs or {}).get("url", "") or "", (fs or {}).get("note", "") or ""
     ids = sorted(set(PALOMAR_ID.findall(url + " " + note)))
     if not ids:
@@ -171,19 +173,22 @@ def palomar_check(number, fs, cache, offline):
     for pid in ids:
         if pid not in cache:
             code, text = http_get("%s/versions/%s.json" % (PALOMAR_DATA, pid))
-            entry, repo = None, None
+            entry, repo, record = None, None, ""
             try:
                 entry = json.loads(text)["entries"][-1] if code == 200 else None
                 if entry:
                     c2, t2 = http_get("%s/%s" % (PALOMAR_DATA, entry["path"]))
-                    repo = (json.loads(t2).get("source") or {}).get("repository") if c2 == 200 else None
+                    if c2 == 200:
+                        record = t2
+                        repo = (json.loads(t2).get("source") or {}).get("repository")
             except (ValueError, KeyError, IndexError, TypeError):
                 entry = None
-            cache[pid] = (entry, repo)
-        entry, repo = cache[pid]
+            cache[pid] = (entry, repo, record)
+        entry, repo, record = cache[pid]
         if not entry or entry.get("status") != "registered":
             continue
-        if not re.search(r"(?<!\d)%s(?!\d)" % number, entry.get("title", "")):
+        if not (re.search(r"(?<!\d)%s(?!\d)" % number, entry.get("title", ""))
+                or re.search(r"[Ee]rdos_?%s(?!\d)" % number, record)):
             continue
         if pid in url or (repo and repo.lower() in url.lower()):
             return True, "Palomar %s registered" % pid

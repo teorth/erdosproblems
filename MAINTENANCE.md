@@ -151,7 +151,6 @@ Items parked with a reason. `triage.py` reports anything written **#N** here as
 | **#553** (985 → proved) | Waiting only for the problem page. The maintainer accepts Alpöge's proof of GRH for Dirichlet L-functions (2026-11-30), so the argument (McGown–Treviño–Trudgian 2016 under GRH, plus a finite check for p ≤ 2791) is not in question; merge once the page reflects it. |
 | **#570** (742 → proved) | Waiting for the page to cite the Das–Fox preprint. |
 | **#562** (20, 114) | Waiting for formal-conjectures to link the proofs; asked to drop the note on 634. |
-| **#549** (700) | Data change fine; asked the author to remove the stray `oeis_scan.py`. |
 | **#366** (593) | Draft, by the author's choice. |
 | **#716** (602 → `open (Lean)`) | Left to Solve proof only; merge once formal-conjectures links it or it is registered on Palomar. |
 | **#719** (35 problems → `Lean`) | Left to Solve proofs only; its 14 link-only additions went in via #721. Hold the rest until formal-conjectures or Palomar covers them; 504 never qualifies (partial, #547). |
