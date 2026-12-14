@@ -8,6 +8,15 @@ from jsonschema import validate, Draft202012Validator
 
 from derive_status import UNFORMALIZED, expected_status
 
+# The verdict below starts with an emoji, which a legacy Windows console (cp1251,
+# cp1252, ...) cannot encode, so the print raises UnicodeEncodeError after a
+# successful run.  Reconfigure stdout when it did not start out as UTF-8.
+if (getattr(sys.stdout, "encoding", "") or "").lower().replace("-", "") != "utf8":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, OSError):
+        pass
+
 # --- Custom Loader to Log Clickable Duplicate Key Errors ---
 class DuplicateKeyLoggingLoader(yaml.SafeLoader):
     def __init__(self, stream, error_log, filepath):
