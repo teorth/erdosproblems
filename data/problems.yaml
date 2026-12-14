@@ -10970,8 +10970,8 @@
     last_update: "2025-10-23"
   oeis: ["N/A"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-14"
   forum:
     posts: 2
     proof_claims: 2
