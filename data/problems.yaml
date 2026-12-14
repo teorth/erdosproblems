@@ -11981,7 +11981,7 @@
   status:
     state: "open"
     last_update: "2026-01-30"
-  oeis: ["N/A"]
+  oeis: ["A403639"]
   formalized:
     state: "no"
     last_update: "2025-08-31"
