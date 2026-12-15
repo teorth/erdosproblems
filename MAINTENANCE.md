@@ -152,6 +152,7 @@ Items parked with a reason. `triage.py` reports anything written **#N** here as
 | **#570** (742 → proved) | Waiting for the page to cite the Das–Fox preprint. |
 | **#562** (20, 114) | Waiting for formal-conjectures to link the proofs; asked to drop the note on 634. |
 | **#366** (593) | Draft, by the author's choice. |
+| **#739** (1110), **#741** (935), **#742** (1144) | Lean proofs in the contributors' own repositories; neither formal-conjectures nor Palomar covers them (for 935, formal-conjectures links only part ii). Merge once either does. |
 | **#716** (602 → `open (Lean)`) | Left to Solve proof only; merge once formal-conjectures links it or it is registered on Palomar. |
 | **#719** (35 problems → `Lean`) | Left to Solve proofs only; its 14 link-only additions went in via #721. Hold the rest until formal-conjectures or Palomar covers them; 504 never qualifies (partial, #547). |
 | **#699** (671 → `open (Lean)`) | Lean link neither in formal-conjectures (statement under review in formal-conjectures#7997) nor registered on Palomar; merge once either is. |
