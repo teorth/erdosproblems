@@ -31,6 +31,21 @@ from ruamel.yaml import YAML
 from ruamel.yaml.comments import CommentedMap
 from ruamel.yaml.scalarstring import DoubleQuotedScalarString as DQ
 
+# The verdicts below are printed with a leading emoji.  On Windows the console
+# encoding is often a legacy code page (cp1251, cp1252), where that print raises
+# UnicodeEncodeError after the work has already succeeded: the contributor sees
+# a traceback instead of "up-to-date", and a non-zero exit code for a run that
+# found nothing wrong.  CI is Linux-only, so it never hits this.  Unencodable
+# characters are replaced rather than raised, so a console that cannot draw the
+# emoji still gets the verdict.
+if (getattr(sys.stdout, "encoding", "") or "").lower().replace("-", "") != "utf8":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, OSError):
+        # A stream without reconfigure(), or one already closed or swapped out
+        # by a test harness: leave it alone, the message will still go out.
+        pass
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data" / "problems.yaml"
 

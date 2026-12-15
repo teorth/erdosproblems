@@ -7,6 +7,17 @@ from pathlib import Path
 from datetime import datetime
 from ruamel.yaml import YAML
 
+# The verdicts below are printed with a leading emoji, which a legacy Windows
+# console encoding (cp1251, cp1252) cannot represent: the print then raises
+# UnicodeEncodeError after the work has already succeeded.  Reconfiguring
+# stdout to UTF-8 keeps the message as it is and lets undrawable characters be
+# replaced rather than raised.
+if (getattr(sys.stdout, "encoding", "") or "").lower().replace("-", "") != "utf8":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, OSError):
+        pass
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data" / "problems.yaml"
 API_URL = "https://api.github.com/repos/google-deepmind/formal-conjectures/git/trees/main?recursive=1"
