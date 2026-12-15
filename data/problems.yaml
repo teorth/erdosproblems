@@ -7502,7 +7502,9 @@
     state: "falsifiable"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-15"
+    url: "https://github.com/Tariolle/brocard-ramanujan/tree/064826230832ae3fdbad50cc0b242df1a528839b"
   status:
     state: "falsifiable"
     last_update: "2025-08-31"
