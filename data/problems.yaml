@@ -20990,10 +20990,12 @@
     last_update: "2025-12-07"
   formal_status:
     state: "Lean"
-    last_update: "2026-12-12"
-    url: "https://github.com/ben-cresswell4-crypto/erdos-1110/blob/4c889214cbaad7d085bdf2564ce9f07e040a1dc6/Companion.lean#L1983"
+    last_update: "2026-12-15"
+    url: "https://github.com/ben-cresswell4-crypto/erdos-1110/blob/25c1ef556d896db530e0aec65791ab985abbfff1/Companion.lean#L1983"
     note: >-
-      Ben Cresswell with OpenAI Codex (Lean 4.36.0). ErdosLewin.full_problem
+      Ben Cresswell with OpenAI Codex (Lean 4.36.0). The density theorem
+      ErdosLewin.densities is registered as PALOMAR-2026-12-15-000016.
+      The combined theorem ErdosLewin.full_problem
       gives the exact natural densities for all coprime bases greater than 1
       and, outside {2,3}, an infinite pairwise coprime family of non-representable
       integers that pass every congruence test. Yu and Chen, followed by
