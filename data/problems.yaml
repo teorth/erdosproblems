@@ -21050,7 +21050,9 @@
     state: "open"
     last_update: "2025-12-07"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-16"
+    url: "https://github.com/tokengr1nder/Erdos1111/blob/326ab9ea0594146bf470437eff01ef0959742175/Submission/Official.lean#L35-L48"
   status:
     state: "open"
     last_update: "2025-12-07"
