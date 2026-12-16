@@ -258,7 +258,7 @@
   status:
     state: "solved (Lean)"
     last_update: "2026-11-29"
-  oeis: ["A143824", "possible"]
+  oeis: ["A143824", "A402845"]
   formalized:
     state: "yes"
     last_update: "2025-11-02"
