@@ -6469,8 +6469,8 @@
     last_update: "2026-09-16"
   oeis: ["N/A"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-17"
   tags: ["number theory", "complete sequences"]
 
 - number: "344"
@@ -10030,8 +10030,8 @@
     last_update: "2025-08-31"
   oeis: ["N/A"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-17"
   forum:
     posts: 2
   tags: ["geometry", "probability"]
@@ -21953,8 +21953,8 @@
     state: "open"
     last_update: "2026-01-23"
   formalized:
-    state: "no"
-    last_update: "2026-01-23"
+    state: "yes"
+    last_update: "2026-12-17"
   forum:
     posts: 1
   oeis: ["N/A"]
@@ -21971,8 +21971,8 @@
     state: "open"
     last_update: "2026-01-23"
   formalized:
-    state: "no"
-    last_update: "2026-01-23"
+    state: "yes"
+    last_update: "2026-12-17"
   forum:
     posts: 1
   oeis: ["N/A"]
@@ -22262,8 +22262,8 @@
     state: "open"
     last_update: "2026-01-23"
   formalized:
-    state: "no"
-    last_update: "2026-01-23"
+    state: "yes"
+    last_update: "2026-12-17"
   forum:
     posts: 2
   oeis: ["N/A"]
@@ -22433,8 +22433,8 @@
     state: "open"
     last_update: "2026-03-07"
   formalized:
-    state: "no"
-    last_update: "2026-03-07"
+    state: "yes"
+    last_update: "2026-12-17"
   oeis: ["A053669", "A053670", "A053671", "A053672", "A053673", "A053674", "possible"]
   tags: ["number theory"]
 
