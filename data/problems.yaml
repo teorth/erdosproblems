@@ -11997,7 +11997,7 @@
   status:
     state: "open"
     last_update: "2026-01-30"
-  oeis: ["N/A"]
+  oeis: ["A403639"]
   formalized:
     state: "yes"
     last_update: "2026-12-15"
