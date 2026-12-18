@@ -18734,16 +18734,16 @@
     state: "solved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-18"
+    url: "https://github.com/TWildberger/jsp-000822-erdos989"
     note: >-
-      Lean formalization contribution by Collin Yuanjie Ren (AI-assisted): Beck’s
-      absolute
-      closed-disk running-radius bounds and qualitative unboundedness. The lower radius
-      is at most R
-      and the upper set may depend on R; stronger fixed-radius/global-set quantifiers
-      are not
-      claimed. Proof and reproduction:
-      https://github.com/CollinYuanjieRen/awards/blob/4ed852624aed9eca1f9d1b98af398f8e7785ede2/submissions/jsp-000822-cyr/README.md
+      Unconditional Lean 4.36.0 formalization by Tyler Wildberger and Anugya Sood
+      (AI-assisted) proving all three statements in
+      FormalConjectures/ErdosProblems/989.lean (erdos_989, Beck's sharp c * sqrt(r)
+      lower bound for all r >= 1, and Beck's sqrt(r log r) upper bound across
+      0 < rho <= r) together with the global-set strengthening where a single fixed
+      infinite discrete planar set A subset R^2 works across all large radii r.
   status:
     state: "solved"
     last_update: "2025-08-31"
