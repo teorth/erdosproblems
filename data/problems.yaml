@@ -17858,7 +17858,9 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-18"
+    url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012&version=1"
   status:
     state: "open"
     last_update: "2025-08-31"
