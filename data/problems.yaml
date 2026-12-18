@@ -1379,7 +1379,9 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-16"
+    url: "https://github.com/TWildberger/jsp-000093-erdos76"
   status:
     state: "proved"
     last_update: "2025-08-31"
