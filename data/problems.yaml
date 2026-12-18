@@ -2520,7 +2520,7 @@
   status:
     state: "solved (Lean)"
     last_update: "2026-11-28"
-  oeis: ["possible"]
+  oeis: ["A403799"]
   formalized:
     state: "yes"
     last_update: "2026-09-19"
