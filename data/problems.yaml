@@ -7184,7 +7184,9 @@
     state: "disproved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-17"
+    url: "https://github.com/TWildberger/jsp-000315-erdos381"
   status:
     state: "disproved"
     last_update: "2025-08-31"
