@@ -12333,8 +12333,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/652.lean, erdos_652)."
   status:
-    state: "proved"
-    last_update: "2026-01-17"
+    state: "proved (Lean)"
+    last_update: "2026-12-18"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -17287,8 +17287,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/911.lean, erdos_911)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-18"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -17898,8 +17898,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/944.lean, erdos_944)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-18"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -20187,8 +20187,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/1062.lean, erdos_1062.parts.ii)."
   status:
-    state: "open"
-    last_update: "2025-09-28"
+    state: "open (Lean)"
+    last_update: "2026-12-18"
   formalized:
     state: "yes"
     last_update: "2026-01-05"
@@ -20229,8 +20229,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/1064.lean, erdos_1064)."
   status:
-    state: "proved"
-    last_update: "2025-12-12"
+    state: "proved (Lean)"
+    last_update: "2026-12-18"
   formalized:
     state: "yes"
     last_update: "2025-12-10"
@@ -22844,8 +22844,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/1201.lean, erdos_1201)."
   status:
-    state: "open"
-    last_update: "2026-04-04"
+    state: "open (Lean)"
+    last_update: "2026-12-18"
   formalized:
     state: "yes"
     last_update: "2026-06-07"
