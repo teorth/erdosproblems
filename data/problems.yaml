@@ -7512,8 +7512,8 @@
     last_update: "2026-12-15"
     url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000178&version=1"
   status:
-    state: "falsifiable"
-    last_update: "2025-08-31"
+    state: "falsifiable (Lean)"
+    last_update: "2026-12-15"
   oeis: ["A146968", "A141399"]
   formalized:
     state: "yes"
@@ -11134,10 +11134,11 @@
     state: "Lean"
     last_update: "2026-12-15"
     url: "https://github.com/tokengr1nder/Erdos588/tree/aebd8ab627eee5789942ed4939baf9f8d441126b"
-    note: "Lean proof for every fixed k ≥ 4 at https://github.com/tokengr1nder/Erdos588/blob/aebd8ab627eee5789942ed4939baf9f8d441126b/Submission/E101/Official.lean. Palomar entry at https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000143"
+    note: "Lean proof for every fixed k ≥ 4 at https://github.com/tokengr1nder/Erdos588/blob/aebd8ab627eee5789942ed4939baf9f8d441126b/Submission/E101/Official.lean.
+      Palomar entry at https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000143"
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-15"
   oeis: ["A006065", "A008997"]
   formalized:
     state: "yes"
@@ -17867,8 +17868,8 @@
     last_update: "2026-12-18"
     url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012&version=1"
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-18"
   oeis: ["A085252", "A085253", "A085255"]
   formalized:
     state: "yes"
