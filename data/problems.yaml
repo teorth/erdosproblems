@@ -21731,7 +21731,14 @@
     state: "open"
     last_update: "2026-01-23"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-13"
+    url: "https://github.com/saasom/Erdos1144"
+    note: "Erdos.Problem1144.erdos1144 in saasom/Erdos1144 proves almost-sure
+      positive unboundedness of the normalized partial sums in the canonical
+      completely multiplicative model. See Gou and Xu (arXiv:2609.12940) for
+      the mathematical result. The Lean proof has yet to be digested by a
+      human reader, so the informal status remains open."
   status:
     state: "open"
     last_update: "2026-01-23"
