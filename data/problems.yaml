@@ -22258,6 +22258,7 @@
     last_update: "2026-01-23"
   formal_status:
     state: "unformalized"
+    note: "Parts 2-4 formalized in Lean: https://github.com/tokengr1nder/Erdos1172, Palomar PALOMAR-2026-11-22-000002"
   status:
     state: "open"
     last_update: "2026-01-23"
