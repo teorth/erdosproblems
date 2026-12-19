@@ -28,7 +28,7 @@ There are 1221 problems in total, of which
 - 0 have a literature review requested.
 - [521](https://teorth.github.io/erdosproblems/?formal=Lean) have a *solution* formalized in [Lean](https://lean-lang.org/).  This need not be a subset of the solved problems above: a formalized solution that has not yet been digested by a human reader keeps its informal status (so can appear as, e.g., "open (Lean)").
 - [1104](https://teorth.github.io/erdosproblems/?formalized=yes) have their *statements* formalized in [Lean](https://lean-lang.org/) in the [Formal Conjectures Repository](https://github.com/google-deepmind/formal-conjectures).
-- [425](https://teorth.github.io/erdosproblems/?oeis=linked) have been linked to 569 distinct [OEIS](https://oeis.org/) sequences, with a total of 660 links created.
+- [425](https://teorth.github.io/erdosproblems/?oeis=linked) have been linked to 569 distinct [OEIS](https://oeis.org/) sequences, with a total of 661 links created.
   - 191 of these OEIS sequences were added since the creation of this database (A387000 onwards).
 - [257](https://teorth.github.io/erdosproblems/?oeis=possible) are potentially related to an [OEIS](https://oeis.org/) sequence not already listed.
   - 178 of these problems are not currently linked to any existing [OEIS](https://oeis.org/) sequence.
