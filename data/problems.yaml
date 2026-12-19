@@ -21123,7 +21123,10 @@
     state: "open"
     last_update: "2025-12-07"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-16"
+    url: "https://github.com/tokengr1nder/Erdos1111/blob/326ab9ea0594146bf470437eff01ef0959742175/Submission/Official.lean#L35-L48"
+    note: "Chenghua Liu and Boning Meng, A disproof of the El-Zahar-Erdős conjecture, arXiv:2611.24735 (2026), https://arxiv.org/abs/2611.24735. Lean formalization of the weaker case with clique number below 4 and c = 7. Registered at https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000086"
   status:
     state: "open"
     last_update: "2025-12-07"
