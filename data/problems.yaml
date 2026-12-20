@@ -19411,7 +19411,7 @@
     last_update: "2026-09-19"
   forum:
     posts: 8
-  oeis: ["N/A"]
+  oeis: ["A403869"]
   tags: ["graph theory"]
 
 - number: "1022"
