@@ -1388,8 +1388,8 @@
     url: "https://github.com/TWildberger/jsp-000093-erdos76"
     note: "Registered on Palomar as PALOMAR-2026-12-19-000323 (https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000323)."
   status:
-    state: "proved"
-    last_update: "2025-08-31"
+    state: "proved (Lean)"
+    last_update: "2026-12-16"
   oeis: ["A060407"]
   formalized:
     state: "no"
@@ -9646,8 +9646,8 @@
     url: "https://github.com/Leo66Gao/erdos509-palomar/commit/54ebacfd169df0bb6e1002b40183d8d706f95416"
     note: "Registered as PALOMAR-2026-12-19-000181."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-17"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -18777,10 +18777,11 @@
       lower bound for all r >= 1, and Beck's sqrt(r log r) upper bound across
       0 < rho <= r) together with the global-set strengthening where a single fixed
       infinite discrete planar set A subset R^2 works across all large radii r.
-      Registered on Palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000280 (PALOMAR-2026-12-19-000280).
+      Registered on Palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000280
+      (PALOMAR-2026-12-19-000280).
   status:
-    state: "solved"
-    last_update: "2025-08-31"
+    state: "solved (Lean)"
+    last_update: "2026-12-18"
   oeis: ["possible"]
   formalized:
     state: "yes"
@@ -21133,10 +21134,12 @@
     state: "Lean"
     last_update: "2026-12-16"
     url: "https://github.com/tokengr1nder/Erdos1111/blob/326ab9ea0594146bf470437eff01ef0959742175/Submission/Official.lean#L35-L48"
-    note: "Chenghua Liu and Boning Meng, A disproof of the El-Zahar-Erdős conjecture, arXiv:2611.24735 (2026), https://arxiv.org/abs/2611.24735. Lean formalization of the weaker case with clique number below 4 and c = 7. Registered at https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000086"
+    note: "Chenghua Liu and Boning Meng, A disproof of the El-Zahar-Erdős conjecture,
+      arXiv:2611.24735 (2026), https://arxiv.org/abs/2611.24735. Lean formalization
+      of the weaker case with clique number below 4 and c = 7. Registered at https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000086"
   status:
-    state: "open"
-    last_update: "2025-12-07"
+    state: "open (Lean)"
+    last_update: "2026-12-16"
   formalized:
     state: "yes"
     last_update: "2026-10-22"
@@ -21780,13 +21783,13 @@
     last_update: "2026-12-19"
     url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000057&version=1"
     note: "Palomar entry PALOMAR-2026-12-19-000057 (saasom/Erdos1144, Erdos1144.erdos_1144)
-      proves almost-sure positive unboundedness of the normalized partial sums in the
-      canonical completely multiplicative model. See Gou and Xu (arXiv:2609.12940) for
-      the mathematical result. The Lean proof has yet to be digested by a human reader,
-      so the informal status remains open."
+      proves almost-sure positive unboundedness of the normalized partial sums in
+      the canonical completely multiplicative model. See Gou and Xu (arXiv:2609.12940)
+      for the mathematical result. The Lean proof has yet to be digested by a human
+      reader, so the informal status remains open."
   status:
-    state: "open"
-    last_update: "2026-01-23"
+    state: "open (Lean)"
+    last_update: "2026-12-19"
   formalized:
     state: "yes"
     last_update: "2026-12-17"
