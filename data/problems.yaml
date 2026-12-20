@@ -18744,6 +18744,7 @@
       lower bound for all r >= 1, and Beck's sqrt(r log r) upper bound across
       0 < rho <= r) together with the global-set strengthening where a single fixed
       infinite discrete planar set A subset R^2 works across all large radii r.
+      Registered on Palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000280 (PALOMAR-2026-12-19-000280).
   status:
     state: "solved"
     last_update: "2025-08-31"
