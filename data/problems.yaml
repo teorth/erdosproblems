@@ -1383,7 +1383,10 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-16"
+    url: "https://github.com/TWildberger/jsp-000093-erdos76"
+    note: "Registered on Palomar as PALOMAR-2026-12-19-000323 (https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000323)."
   status:
     state: "proved"
     last_update: "2025-08-31"
