@@ -13429,7 +13429,10 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-11-29"
+    url: "https://github.com/aliromman/math/tree/6316731b7a3707f5a207e0c983188d60c34a20df/conjectures/ErdosSuranyi708"
+    note: "Lean 4 (Mathlib) proof of g(n) <= 2n (PR #120, merged 2026-11-29); independently rebuilt and bridged to Formal Conjectures PR #8104 at https://erdosproblemaday.com/submission/fahacw. Paper: https://doi.org/10.5281/zenodo.25175210"
   status:
     state: "open"
     last_update: "2025-08-31"
