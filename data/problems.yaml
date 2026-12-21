@@ -6031,8 +6031,8 @@
     url: "https://github.com/TWildberger/erdos-320-egyptian-subsums"
     note: "Registered on Palomar as PALOMAR-2026-12-20-000035 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000035)."
   status:
-    state: "solved"
-    last_update: "2025-08-31"
+    state: "solved (Lean)"
+    last_update: "2026-12-20"
   oeis: ["A072207"]
   formalized:
     state: "yes"
@@ -17401,8 +17401,8 @@
     url: "https://github.com/TWildberger/erdos-916-thomassen-wheel"
     note: "Registered on Palomar as PALOMAR-2026-12-20-000034 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000034)."
   status:
-    state: "proved"
-    last_update: "2025-08-31"
+    state: "proved (Lean)"
+    last_update: "2026-12-20"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -19237,8 +19237,8 @@
     url: "https://github.com/TWildberger/erdos-1012-woodall-cycle-thresholds"
     note: "Registered on Palomar as PALOMAR-2026-12-20-000115 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000115)."
   status:
-    state: "solved"
-    last_update: "2025-10-31"
+    state: "solved (Lean)"
+    last_update: "2026-12-20"
   formalized:
     state: "no"
     last_update: "2025-09-10"
@@ -22826,8 +22826,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/1198.lean, erdos_1198)."
   status:
-    state: "disproved"
-    last_update: "2026-04-24"
+    state: "disproved (Lean)"
+    last_update: "2026-12-20"
   formalized:
     state: "yes"
     last_update: "2026-10-21"
