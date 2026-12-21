@@ -6026,7 +6026,10 @@
     state: "solved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-20"
+    url: "https://github.com/TWildberger/erdos-320-egyptian-subsums"
+    note: "Registered on Palomar as PALOMAR-2026-12-20-000035 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000035)."
   status:
     state: "solved"
     last_update: "2025-08-31"
