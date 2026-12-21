@@ -21536,8 +21536,8 @@
     state: "open"
     last_update: "2026-01-01"
   formalized:
-    state: "no"
-    last_update: "2026-01-01"
+    state: "yes"
+    last_update: "2026-12-21"
   forum:
     posts: 6
   oeis: ["N/A"]
