@@ -19473,7 +19473,7 @@
   formalized:
     state: "yes"
     last_update: "2026-10-07"
-  oeis: ["possible"]
+  oeis: ["A401266"]
   tags: ["graph theory", "hypergraphs"]
 
 - number: "1025"
