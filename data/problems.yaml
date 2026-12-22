@@ -19161,7 +19161,7 @@
     last_update: "2026-08-05"
   forum:
     posts: 7
-  oeis: ["N/A"]
+  oeis: ["A403993"]
   tags: ["graph theory", "cycles"]
 
 - number: "1009"
