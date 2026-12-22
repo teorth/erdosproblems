@@ -21956,7 +21956,9 @@
     state: "open"
     last_update: "2026-01-23"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-21"
+    url: "https://github.com/wiesenthal/erdos-1152/blob/3f992d22abc058d8f2df15e5d6f47717364e092a/Solution.lean"
   status:
     state: "open"
     last_update: "2026-01-23"
