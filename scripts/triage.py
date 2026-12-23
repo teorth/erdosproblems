@@ -319,15 +319,23 @@ def triage_prs(repo, main_text, main_db, fc, offline, held):
         # duplicates: same new value for the same field of the same entry
         sig = tuple(sorted((k, f, json.dumps(v[1], sort_keys=True, default=str))
                            for k, ch in changes.items() for f, v in ch.items()))
-        dup_of = seen.get(sig) if sig else None
-        if sig and dup_of is None:
-            seen[sig] = n
+        # Closing needs an original that could itself be merged, and a copy that
+        # carries nothing beyond it (the signature only covers the data).
+        dup_of = seen.get(sig) if sig and data_only else None
 
         oeis_ok, lean_ok = None, None
         if fields == {"oeis"} and data_only:
             missing, unknown = [], []
+            additive = True
             for k, ch in changes.items():
                 added = oeis_ids(ch["oeis"][1]) - oeis_ids(ch["oeis"][0])
+                removed = oeis_ids(ch["oeis"][0]) - oeis_ids(ch["oeis"][1])
+                if removed:
+                    additive = False
+                    r["notes"].append("%s: removes %s" % (k, ", ".join(sorted(removed))))
+                if not added:
+                    additive = False
+                    r["notes"].append("%s: adds no OEIS id" % k)
                 if "possible" in (ch["oeis"][0] or []) and "possible" not in (ch["oeis"][1] or []):
                     r["notes"].append("%s: drops 'possible'" % k)
                 for aid in sorted(added):
@@ -337,7 +345,7 @@ def triage_prs(repo, main_text, main_db, fc, offline, held):
                 r["notes"].append("no backlink to the problem: " + ", ".join(missing))
             if unknown:
                 r["notes"].append("OEIS lookup failed: " + ", ".join(unknown))
-            oeis_ok = not missing and not unknown
+            oeis_ok = additive and not missing and not unknown
         if fields == {"formal_status"} and data_only:
             lean_ok = True
             for k, ch in changes.items():
@@ -377,7 +385,14 @@ def triage_prs(repo, main_text, main_db, fc, offline, held):
         if not p.get("statusCheckRollup"):
             r["notes"].append("no CI run (first-time contributor awaiting approval?)")
 
-        if DATA in files and not conflict and not changes:
+        usable = not (p["isDraft"] or conflict or stray or r.get("valid") is False
+                      or failing)
+        if sig and usable:
+            seen.setdefault(sig, n)
+
+        # compare whole trees: `changes` says nothing about files besides DATA
+        _, main_tree = sh(["git", "rev-parse", "HEAD^{tree}"])
+        if DATA in files and not conflict and tree == main_tree.strip():
             kind = "LANDED"
         elif n in held:
             kind = "HELD"
@@ -387,7 +402,7 @@ def triage_prs(repo, main_text, main_db, fc, offline, held):
         elif dup_of is not None:
             kind = "DUPLICATE"
             r["notes"].append("same change as #%d" % dup_of)
-        elif p["isDraft"] or conflict or stray or r.get("valid") is False or failing:
+        elif not usable:
             kind = "BLOCKED"
             if p["isDraft"]:
                 r["notes"].append("draft")
