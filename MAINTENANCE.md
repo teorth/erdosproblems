@@ -148,11 +148,10 @@ Items parked with a reason. `triage.py` reports anything written **#N** here as
 | item | state |
 | --- | --- |
 | **#479** (620 → solved) | Waiting for the problem page to cite arXiv:2607.16118. |
-| **#553** (985 → proved) | Waiting only for the problem page. The maintainer accepts Alpöge's proof of GRH for Dirichlet L-functions (2026-11-30), so the argument (McGown–Treviño–Trudgian 2016 under GRH, plus a finite check for p ≤ 2791) is not in question; merge once the page reflects it. |
 | **#570** (742 → proved) | Waiting for the page to cite the Das–Fox preprint. |
 | **#562** (20, 114) | Waiting for formal-conjectures to link the proofs; asked to drop the note on 634. |
-| **#366** (593) | Draft, by the author's choice. |
-| **#741** (935), **#769** (381), **#778** (708) | Lean proofs in the contributors' own repositories; neither formal-conjectures nor Palomar covers them (for 935, formal-conjectures links only part ii; for 708, formal-conjectures#8104 is not merged). Merge once either does. |
+| **#787** (1152) | Palomar registration pending (author's statement, 2026-12-22); merge once the entry is registered and the url matches it. |
+| **#778** (708) | Lean proof in the contributor's own repository; neither formal-conjectures nor Palomar covers it (formal-conjectures#8104 is not merged). Merge once either does. |
 | **#739** (1110) | Partial: Palomar PALOMAR-2026-12-15-000016 registers only `ErdosLewin.densities`, which is part (i), and formal-conjectures links no proof of part (ii). Merge once part (ii) (e.g. `ErdosLewin.full_problem`) is registered or linked. |
 | **#716** (602 → `open (Lean)`) | Left to Solve proof only; merge once formal-conjectures links it or it is registered on Palomar. |
 | **#719** (35 problems → `Lean`) | Left to Solve proofs only; its 14 link-only additions went in via #721. Hold the rest until formal-conjectures or Palomar covers them; 504 never qualifies (partial, #547). |
