@@ -947,7 +947,10 @@
     state: "open"
     last_update: "2026-05-28"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-23"
+    url: "https://github.com/jxzd123452/erdos-52-lean/tree/82bf06a5a58cb4b6a9390ceec41bb42fb70d13ef"
+    note: "Registered on Palomar as PALOMAR-2026-12-18-000108 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000108)."
   status:
     state: "open"
     last_update: "2026-05-28"
