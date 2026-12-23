@@ -7194,7 +7194,10 @@
     state: "disproved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-21"
+    url: "https://github.com/TWildberger/jsp-000315-erdos381/tree/a601973abc71e3b361d15efcf1cb029a744bf16b"
+    note: "Registered on Palomar as PALOMAR-2026-12-21-000089 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000089)."
   status:
     state: "disproved"
     last_update: "2025-08-31"
