@@ -7199,8 +7199,8 @@
     url: "https://github.com/TWildberger/jsp-000315-erdos381/tree/a601973abc71e3b361d15efcf1cb029a744bf16b"
     note: "Registered on Palomar as PALOMAR-2026-12-21-000089 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000089)."
   status:
-    state: "disproved"
-    last_update: "2025-08-31"
+    state: "disproved (Lean)"
+    last_update: "2026-12-21"
   oeis: ["A002182"]
   formalized:
     state: "no"
@@ -11241,10 +11241,11 @@
     state: "Lean"
     last_update: "2026-07-29"
     url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000018"
-    note: "Registered on Palomar as PALOMAR-2026-11-16-000018 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000018): Erdos593.TripleSystem.isObligatory_iff_isolatedReduction_intrinsic"
+    note: "Registered on Palomar as PALOMAR-2026-11-16-000018 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000018):
+      Erdos593.TripleSystem.isObligatory_iff_isolatedReduction_intrinsic"
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-07-29"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -15222,8 +15223,8 @@
     url: "https://github.com/TWildberger/jsp-000657-erdos800/tree/7ad2a7f59987b2242bed77da044fa0759cf2ccad"
     note: "Registered on Palomar as PALOMAR-2026-12-21-000091 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000091)."
   status:
-    state: "proved"
-    last_update: "2025-08-31"
+    state: "proved (Lean)"
+    last_update: "2026-12-21"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -15845,8 +15846,8 @@
     url: "https://github.com/TWildberger/erdos-833-hypergraph-degree/tree/934f05d5015b1a1bf005272c3b27a86a42159c89"
     note: "Registered on Palomar as PALOMAR-2026-12-22-000163 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000163)."
   status:
-    state: "proved"
-    last_update: "2025-08-31"
+    state: "proved (Lean)"
+    last_update: "2026-12-22"
   oeis: ["possible"]
   formalized:
     state: "yes"
@@ -17764,10 +17765,11 @@
     state: "Lean"
     last_update: "2026-12-12"
     url: "https://github.com/steven-khimba/palomar935/blob/8cfba7dcdb2d3a9d616c43e7e7aaf8e140fbfc25/Solution.lean"
-    note: "Parts (i) and (iii) use OpenAI's Lean proof of abc. Part (ii) adapts Daniel Veljjanoski's Pell proof. Palomar registry: PALOMAR-2026-12-18-000130."
+    note: "Parts (i) and (iii) use OpenAI's Lean proof of abc. Part (ii) adapts Daniel
+      Veljjanoski's Pell proof. Palomar registry: PALOMAR-2026-12-18-000130."
   status:
-    state: "open"
-    last_update: "2025-09-04"
+    state: "open (Lean)"
+    last_update: "2026-12-12"
   oeis: ["A057521", "A389244", "possible"]
   formalized:
     state: "yes"
@@ -18715,8 +18717,8 @@
   formal_status:
     state: "unformalized"
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "proved"
+    last_update: "2026-11-24"
   oeis: ["A002233", "A219429", "A103309", "possible"]
   formalized:
     state: "yes"
