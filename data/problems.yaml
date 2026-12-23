@@ -16590,8 +16590,8 @@
       (FormalConjectures/ErdosProblems/872.lean, erdos_872.parts.i, erdos_872.parts.ii).
       Other parts link: https://github.com/ilpauzner/formal-conjectures/blob/d9299da16287d2347e375d9eec253eec455bae75/FormalConjectures/ErdosProblems/872.lean."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-22"
   oeis: ["in progress"]
   formalized:
     state: "yes"
@@ -18723,7 +18723,7 @@
     state: "unformalized"
   status:
     state: "proved"
-    last_update: "2026-11-24"
+    last_update: "2026-12-21"
   oeis: ["A002233", "A219429", "A103309", "possible"]
   formalized:
     state: "yes"
@@ -19353,8 +19353,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/1017.lean, erdos_1017)."
   status:
-    state: "open"
-    last_update: "2025-09-12"
+    state: "open (Lean)"
+    last_update: "2026-12-22"
   formalized:
     state: "yes"
     last_update: "2026-10-22"
