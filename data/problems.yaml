@@ -1385,7 +1385,7 @@
   formal_status:
     state: "Lean"
     last_update: "2026-12-16"
-    url: "https://github.com/TWildberger/jsp-000093-erdos76"
+    url: "https://github.com/TWildberger/jsp-000093-erdos76/tree/d014c50f93c6f10e41f14a8e1be9ec6ba095e766"
     note: "Registered on Palomar as PALOMAR-2026-12-19-000323 (https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000323)."
   status:
     state: "proved (Lean)"
@@ -6028,7 +6028,7 @@
   formal_status:
     state: "Lean"
     last_update: "2026-12-20"
-    url: "https://github.com/TWildberger/erdos-320-egyptian-subsums"
+    url: "https://github.com/TWildberger/erdos-320-egyptian-subsums/tree/5958f5f19f385e86bc97f4763a8f4fcebe812b6e"
     note: "Registered on Palomar as PALOMAR-2026-12-20-000035 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000035)."
   status:
     state: "solved (Lean)"
@@ -17398,7 +17398,7 @@
   formal_status:
     state: "Lean"
     last_update: "2026-12-20"
-    url: "https://github.com/TWildberger/erdos-916-thomassen-wheel"
+    url: "https://github.com/TWildberger/erdos-916-thomassen-wheel/tree/7edd20b3ca99b6f8f862b8188a51d3e586c25436"
     note: "Registered on Palomar as PALOMAR-2026-12-20-000034 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000034)."
   status:
     state: "proved (Lean)"
@@ -18775,7 +18775,7 @@
   formal_status:
     state: "Lean"
     last_update: "2026-12-18"
-    url: "https://github.com/TWildberger/jsp-000822-erdos989"
+    url: "https://github.com/TWildberger/jsp-000822-erdos989/tree/08ba98a46bbee80020f42625ed0beae424e8f0c2"
     note: >-
       Unconditional Lean 4.36.0 formalization by Tyler Wildberger and Anugya Sood
       (AI-assisted) proving all three statements in
@@ -19234,7 +19234,7 @@
   formal_status:
     state: "Lean"
     last_update: "2026-12-20"
-    url: "https://github.com/TWildberger/erdos-1012-woodall-cycle-thresholds"
+    url: "https://github.com/TWildberger/erdos-1012-woodall-cycle-thresholds/tree/b753da0fa134b37c65b59f2d6c24f14fd3e46366"
     note: "Registered on Palomar as PALOMAR-2026-12-20-000115 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000115)."
   status:
     state: "solved (Lean)"
