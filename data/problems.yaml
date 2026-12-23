@@ -8904,7 +8904,7 @@
   status:
     state: "proved"
     last_update: "2025-08-31"
-  oeis: ["possible"]
+  oeis: ["A404042"]
   formalized:
     state: "yes"
     last_update: "2026-12-12"
