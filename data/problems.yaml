@@ -17755,7 +17755,10 @@
     state: "open"
     last_update: "2025-09-04"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-12"
+    url: "https://github.com/steven-khimba/palomar935/blob/8cfba7dcdb2d3a9d616c43e7e7aaf8e140fbfc25/Solution.lean"
+    note: "Parts (i) and (iii) use OpenAI's Lean proof of abc. Part (ii) adapts Daniel Veljjanoski's Pell proof. Palomar registry: PALOMAR-2026-12-18-000130."
   status:
     state: "open"
     last_update: "2025-09-04"
