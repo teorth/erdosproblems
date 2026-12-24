@@ -1759,7 +1759,10 @@
     state: "disproved"
     last_update: "2026-10-16"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-24"
+    url: "https://github.com/TWildberger/erdos-96-convex-and-erdos-designs/commit/d11547acf61864d41874782ecf1b0348f5dc721b"
+    note: "Registered on Palomar as PALOMAR-2026-12-24-000203 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000203)."
   status:
     state: "disproved"
     last_update: "2026-10-16"
@@ -11423,7 +11426,10 @@
     state: "solved"
     last_update: "2026-07-06"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-24"
+    url: "https://github.com/TWildberger/erdos-96-convex-and-erdos-designs/commit/d11547acf61864d41874782ecf1b0348f5dc721b"
+    note: "Registered on Palomar as PALOMAR-2026-12-24-000203 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000203)."
   status:
     state: "solved"
     last_update: "2026-07-06"
@@ -17176,7 +17182,10 @@
     state: "proved"
     last_update: "2025-10-14"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-24"
+    url: "https://github.com/TWildberger/erdos-96-convex-and-erdos-designs/commit/d11547acf61864d41874782ecf1b0348f5dc721b"
+    note: "Registered on Palomar as PALOMAR-2026-12-24-000203 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000203)."
   status:
     state: "proved"
     last_update: "2025-10-14"
