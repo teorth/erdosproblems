@@ -503,8 +503,8 @@
     last_update: "2025-08-31"
   oeis: ["N/A"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-23"
   forum:
     posts: 2
   tags: ["number theory", "covering systems"]
@@ -947,10 +947,13 @@
     state: "open"
     last_update: "2026-05-28"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-23"
+    url: "https://github.com/jxzd123452/erdos-52-lean/tree/82bf06a5a58cb4b6a9390ceec41bb42fb70d13ef"
+    note: "Registered on Palomar as PALOMAR-2026-12-18-000108 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000108)."
   status:
-    state: "open"
-    last_update: "2026-05-28"
+    state: "open (Lean)"
+    last_update: "2026-12-23"
   oeis: ["A263996"]
   formalized:
     state: "yes"
@@ -1383,10 +1386,13 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-16"
+    url: "https://github.com/TWildberger/jsp-000093-erdos76/tree/d014c50f93c6f10e41f14a8e1be9ec6ba095e766"
+    note: "Registered on Palomar as PALOMAR-2026-12-19-000323 (https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000323)."
   status:
-    state: "proved"
-    last_update: "2025-08-31"
+    state: "proved (Lean)"
+    last_update: "2026-12-16"
   oeis: ["A060407"]
   formalized:
     state: "no"
@@ -6023,10 +6029,13 @@
     state: "solved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-20"
+    url: "https://github.com/TWildberger/erdos-320-egyptian-subsums/tree/5958f5f19f385e86bc97f4763a8f4fcebe812b6e"
+    note: "Registered on Palomar as PALOMAR-2026-12-20-000035 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000035)."
   status:
-    state: "solved"
-    last_update: "2025-08-31"
+    state: "solved (Lean)"
+    last_update: "2026-12-20"
   oeis: ["A072207"]
   formalized:
     state: "yes"
@@ -7188,10 +7197,13 @@
     state: "disproved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-21"
+    url: "https://github.com/TWildberger/jsp-000315-erdos381/tree/a601973abc71e3b361d15efcf1cb029a744bf16b"
+    note: "Registered on Palomar as PALOMAR-2026-12-21-000089 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000089)."
   status:
-    state: "disproved"
-    last_update: "2025-08-31"
+    state: "disproved (Lean)"
+    last_update: "2026-12-21"
   oeis: ["A002182"]
   formalized:
     state: "no"
@@ -8895,7 +8907,7 @@
   status:
     state: "proved"
     last_update: "2025-08-31"
-  oeis: ["possible"]
+  oeis: ["A404042"]
   formalized:
     state: "yes"
     last_update: "2026-12-12"
@@ -9638,10 +9650,13 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-17"
+    url: "https://github.com/Leo66Gao/erdos509-palomar/commit/54ebacfd169df0bb6e1002b40183d8d706f95416"
+    note: "Registered as PALOMAR-2026-12-19-000181."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-17"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -10072,8 +10087,8 @@
     last_update: "2025-08-31"
   oeis: ["possible"]
   formalized:
-    state: "no"
-    last_update: "2025-08-31"
+    state: "yes"
+    last_update: "2026-12-23"
   tags: ["number theory", "ramsey theory"]
 
 - number: "532"
@@ -11226,10 +11241,14 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-07-29"
+    url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000018"
+    note: "Registered on Palomar as PALOMAR-2026-11-16-000018 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000018):
+      Erdos593.TripleSystem.isObligatory_iff_isolatedReduction_intrinsic"
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-07-29"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -13512,7 +13531,7 @@
   status:
     state: "open"
     last_update: "2025-08-31"
-  oeis: ["possible"]
+  oeis: ["A403844", "possible"]
   formalized:
     state: "yes"
     last_update: "2026-10-07"
@@ -15205,10 +15224,13 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-21"
+    url: "https://github.com/TWildberger/jsp-000657-erdos800/tree/7ad2a7f59987b2242bed77da044fa0759cf2ccad"
+    note: "Registered on Palomar as PALOMAR-2026-12-21-000091 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000091)."
   status:
-    state: "proved"
-    last_update: "2025-08-31"
+    state: "proved (Lean)"
+    last_update: "2026-12-21"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -15825,10 +15847,13 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-22"
+    url: "https://github.com/TWildberger/erdos-833-hypergraph-degree/tree/934f05d5015b1a1bf005272c3b27a86a42159c89"
+    note: "Registered on Palomar as PALOMAR-2026-12-22-000163 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000163)."
   status:
-    state: "proved"
-    last_update: "2025-08-31"
+    state: "proved (Lean)"
+    last_update: "2026-12-22"
   oeis: ["possible"]
   formalized:
     state: "yes"
@@ -16564,10 +16589,15 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-22"
+    url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000072&version=1"
+    note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
+      (FormalConjectures/ErdosProblems/872.lean, erdos_872.parts.i, erdos_872.parts.ii).
+      Other parts link: https://github.com/ilpauzner/formal-conjectures/blob/d9299da16287d2347e375d9eec253eec455bae75/FormalConjectures/ErdosProblems/872.lean."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-22"
   oeis: ["in progress"]
   formalized:
     state: "yes"
@@ -17390,10 +17420,13 @@
     state: "proved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-20"
+    url: "https://github.com/TWildberger/erdos-916-thomassen-wheel/tree/7edd20b3ca99b6f8f862b8188a51d3e586c25436"
+    note: "Registered on Palomar as PALOMAR-2026-12-20-000034 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000034)."
   status:
-    state: "proved"
-    last_update: "2025-08-31"
+    state: "proved (Lean)"
+    last_update: "2026-12-20"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -17740,10 +17773,14 @@
     state: "open"
     last_update: "2025-09-04"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-12"
+    url: "https://github.com/steven-khimba/palomar935/blob/8cfba7dcdb2d3a9d616c43e7e7aaf8e140fbfc25/Solution.lean"
+    note: "Parts (i) and (iii) use OpenAI's Lean proof of abc. Part (ii) adapts Daniel
+      Veljjanoski's Pell proof. Palomar registry: PALOMAR-2026-12-18-000130."
   status:
-    state: "open"
-    last_update: "2025-09-04"
+    state: "open (Lean)"
+    last_update: "2026-12-12"
   oeis: ["A057521", "A389244", "possible"]
   formalized:
     state: "yes"
@@ -18686,13 +18723,13 @@
 - number: "985"
   prize: "no"
   informal_status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "proved"
+    last_update: "2026-12-21"
   formal_status:
     state: "unformalized"
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "proved"
+    last_update: "2026-12-21"
   oeis: ["A002233", "A219429", "A103309", "possible"]
   formalized:
     state: "yes"
@@ -18764,19 +18801,21 @@
     state: "solved"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-18"
+    url: "https://github.com/TWildberger/jsp-000822-erdos989/tree/08ba98a46bbee80020f42625ed0beae424e8f0c2"
     note: >-
-      Lean formalization contribution by Collin Yuanjie Ren (AI-assisted): Beck’s
-      absolute
-      closed-disk running-radius bounds and qualitative unboundedness. The lower radius
-      is at most R
-      and the upper set may depend on R; stronger fixed-radius/global-set quantifiers
-      are not
-      claimed. Proof and reproduction:
-      https://github.com/CollinYuanjieRen/awards/blob/4ed852624aed9eca1f9d1b98af398f8e7785ede2/submissions/jsp-000822-cyr/README.md
+      Unconditional Lean 4.36.0 formalization by Tyler Wildberger and Anugya Sood
+      (AI-assisted) proving all three statements in
+      FormalConjectures/ErdosProblems/989.lean (erdos_989, Beck's sharp c * sqrt(r)
+      lower bound for all r >= 1, and Beck's sqrt(r log r) upper bound across
+      0 < rho <= r) together with the global-set strengthening where a single fixed
+      infinite discrete planar set A subset R^2 works across all large radii r.
+      Registered on Palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000280
+      (PALOMAR-2026-12-19-000280).
   status:
-    state: "solved"
-    last_update: "2025-08-31"
+    state: "solved (Lean)"
+    last_update: "2026-12-18"
   oeis: ["possible"]
   formalized:
     state: "yes"
@@ -19150,7 +19189,7 @@
     last_update: "2026-08-05"
   forum:
     posts: 7
-  oeis: ["N/A"]
+  oeis: ["A403993"]
   tags: ["graph theory", "cycles"]
 
 - number: "1009"
@@ -19221,10 +19260,13 @@
     state: "solved"
     last_update: "2025-10-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-20"
+    url: "https://github.com/TWildberger/erdos-1012-woodall-cycle-thresholds/tree/b753da0fa134b37c65b59f2d6c24f14fd3e46366"
+    note: "Registered on Palomar as PALOMAR-2026-12-20-000115 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000115)."
   status:
-    state: "solved"
-    last_update: "2025-10-31"
+    state: "solved (Lean)"
+    last_update: "2026-12-20"
   formalized:
     state: "no"
     last_update: "2025-09-10"
@@ -19311,10 +19353,14 @@
     state: "open"
     last_update: "2025-09-12"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-22"
+    url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-11-000003"
+    note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
+      (FormalConjectures/ErdosProblems/1017.lean, erdos_1017)."
   status:
-    state: "open"
-    last_update: "2025-09-12"
+    state: "open (Lean)"
+    last_update: "2026-12-22"
   formalized:
     state: "yes"
     last_update: "2026-10-22"
@@ -19414,7 +19460,7 @@
     last_update: "2026-09-19"
   forum:
     posts: 8
-  oeis: ["N/A"]
+  oeis: ["A403869"]
   tags: ["graph theory"]
 
 - number: "1022"
@@ -19468,7 +19514,7 @@
   formalized:
     state: "yes"
     last_update: "2026-10-07"
-  oeis: ["possible"]
+  oeis: ["A401266"]
   tags: ["graph theory", "hypergraphs"]
 
 - number: "1025"
@@ -21126,10 +21172,15 @@
     state: "open"
     last_update: "2025-12-07"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-16"
+    url: "https://github.com/tokengr1nder/Erdos1111/blob/326ab9ea0594146bf470437eff01ef0959742175/Submission/Official.lean#L35-L48"
+    note: "Chenghua Liu and Boning Meng, A disproof of the El-Zahar-Erdős conjecture,
+      arXiv:2611.24735 (2026), https://arxiv.org/abs/2611.24735. Lean formalization
+      of the weaker case with clique number below 4 and c = 7. Registered at https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000086"
   status:
-    state: "open"
-    last_update: "2025-12-07"
+    state: "open (Lean)"
+    last_update: "2026-12-16"
   formalized:
     state: "yes"
     last_update: "2026-10-22"
@@ -21517,8 +21568,8 @@
     state: "open"
     last_update: "2026-01-01"
   formalized:
-    state: "no"
-    last_update: "2026-01-01"
+    state: "yes"
+    last_update: "2026-12-21"
   forum:
     posts: 6
   oeis: ["N/A"]
@@ -21756,8 +21807,8 @@
     state: "open"
     last_update: "2026-01-23"
   formalized:
-    state: "no"
-    last_update: "2026-01-23"
+    state: "yes"
+    last_update: "2026-12-23"
   forum:
     posts: 6
   oeis: ["N/A"]
@@ -21769,10 +21820,17 @@
     state: "open"
     last_update: "2026-01-23"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-19"
+    url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000057&version=1"
+    note: "Palomar entry PALOMAR-2026-12-19-000057 (saasom/Erdos1144, Erdos1144.erdos_1144)
+      proves almost-sure positive unboundedness of the normalized partial sums in
+      the canonical completely multiplicative model. See Gou and Xu (arXiv:2609.12940)
+      for the mathematical result. The Lean proof has yet to be digested by a human
+      reader, so the informal status remains open."
   status:
-    state: "open"
-    last_update: "2026-01-23"
+    state: "open (Lean)"
+    last_update: "2026-12-19"
   formalized:
     state: "yes"
     last_update: "2026-12-17"
@@ -22794,10 +22852,14 @@
     state: "disproved"
     last_update: "2026-04-24"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-20"
+    url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000037&version=1"
+    note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
+      (FormalConjectures/ErdosProblems/1198.lean, erdos_1198)."
   status:
-    state: "disproved"
-    last_update: "2026-04-24"
+    state: "disproved (Lean)"
+    last_update: "2026-12-20"
   formalized:
     state: "yes"
     last_update: "2026-10-21"
