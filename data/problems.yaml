@@ -1821,7 +1821,10 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-23"
+    url: "https://github.com/HAClinton/erdos99-lean"
+    note: "For all sufficiently large n, with no explicit bound. Not on Palomar yet."
   status:
     state: "open"
     last_update: "2025-08-31"
