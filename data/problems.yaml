@@ -8213,7 +8213,7 @@
   status:
     state: "proved (Lean)"
     last_update: "2026-02-24"
-  oeis: ["possible"]
+  oeis: ["A002620", "A130518", "A130519", "A130520", "possible"]
   formalized:
     state: "yes"
     last_update: "2025-08-31"
