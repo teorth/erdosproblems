@@ -152,7 +152,6 @@ Items parked with a reason. `triage.py` reports anything written **#N** here as
 | **#562** (20, 114) | Waiting for formal-conjectures to link the proofs; asked to drop the note on 634. |
 | **#787** (1152) | Palomar registration pending (author's statement, 2026-12-22); merge once the entry is registered and the url matches it. |
 | **#800** (99) | Lean proof in the contributor's own repository; not on Palomar (the author says the build exceeds its time limit, and a smaller version is in preparation) and not linked by formal-conjectures. Merge once either covers it. |
-| **#778** (708) | Lean proof in the contributor's own repository; neither formal-conjectures nor Palomar covers it (formal-conjectures#8104 is not merged). Merge once either does. |
 | **#739** (1110) | Partial: Palomar PALOMAR-2026-12-15-000016 registers only `ErdosLewin.densities`, which is part (i), and formal-conjectures links no proof of part (ii). Merge once part (ii) (e.g. `ErdosLewin.full_problem`) is registered or linked. |
 | **#716** (602 → `open (Lean)`) | Left to Solve proof only; merge once formal-conjectures links it or it is registered on Palomar. |
 | **#719** (35 problems → `Lean`) | Left to Solve proofs only; its 14 link-only additions went in via #721. Hold the rest until formal-conjectures or Palomar covers them; 504 never qualifies (partial, #547). |
