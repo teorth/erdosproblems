@@ -10904,10 +10904,11 @@
     state: "Lean"
     last_update: "2026-12-25"
     url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000179&version=1"
-    note: "Registered on Palomar Registry (PALOMAR-2026-12-25-000179, rexhaxyz/erdos-574-lean4 at commit 3d44c34983b509b89719930b425b249ef9649135)."
+    note: "Registered on Palomar Registry (PALOMAR-2026-12-25-000179, rexhaxyz/erdos-574-lean4
+      at commit 3d44c34983b509b89719930b425b249ef9649135)."
   status:
-    state: "disproved"
-    last_update: "2026-03-28"
+    state: "disproved (Lean)"
+    last_update: "2026-12-25"
   oeis: ["A402895"]
   formalized:
     state: "no"
@@ -13469,8 +13470,8 @@
       rebuilt and bridged to Formal Conjectures PR #8104 at https://erdosproblemaday.com/submission/fahacw.
       Paper: https://doi.org/10.5281/zenodo.25175210"
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-11-29"
   oeis: ["possible"]
   formalized:
     state: "no"
@@ -19093,8 +19094,8 @@
     last_update: "2026-12-25"
     url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000022&version=1"
   status:
-    state: "open"
-    last_update: "2025-09-07"
+    state: "open (Lean)"
+    last_update: "2026-12-25"
   formalized:
     state: "yes"
     last_update: "2026-04-28"
@@ -22459,8 +22460,8 @@
     url: "https://github.com/jrusakie/erdos-1176/tree/fb02e637b73398bbf8e3215ad110d60563b4a06a"
     note: "Registered on Palomar as PALOMAR-2026-12-25-000081 v2 (https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000081&version=2)."
   status:
-    state: "not disprovable"
-    last_update: "2026-03-18"
+    state: "not disprovable (Lean)"
+    last_update: "2026-12-25"
   formalized:
     state: "yes"
     last_update: "2026-02-03"
