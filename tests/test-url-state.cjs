@@ -18,6 +18,20 @@ function app(search = '') {
     return { context, input };
 }
 
+test('search matches proof sources and notes on split status records', () => {
+    const { context } = app();
+    vm.runInContext(fs.readFileSync(path.join(__dirname, '../docs/filters.js'), 'utf8'), context);
+    const row = {
+        number: '42',
+        informal_status: { state: 'proved', note: 'Uses a sieve estimate' },
+        formal_status: { state: 'Lean', url: 'https://github.com/Owner/Proof/blob/abc123/Main.lean' }
+    };
+    const rows = [{ number: '1' }, row];
+    for (const term of ['owner/proof', 'ABC123', 'sieve estimate']) {
+        assert.deepEqual(context.searchProblems(rows, term), [row]);
+    }
+});
+
 test('invalid sort settings fall back to a supported column and direction', () => {
     for (const column of ['"', 'missing', 'number"][' ]) {
         const { context } = app('?sort=' + encodeURIComponent(column) + '&dir=sideways');

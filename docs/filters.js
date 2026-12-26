@@ -24,6 +24,8 @@ function searchProblems(problems, query) {
             (problem.status && problem.status.state) || '',
             (problem.status && problem.status.note) || '',
             getInformalState(problem),
+            (problem.informal_status && problem.informal_status.note) || '',
+            (problem.formal_status && problem.formal_status.url) || '',
             getFormalState(problem),
             (problem.formal_status && problem.formal_status.note) || '',
             (problem.formalized && problem.formalized.state) || '',
