@@ -16874,8 +16874,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/885.lean, erdos_885)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-26"
   oeis: ["N/A"]
   formalized:
     state: "yes"
@@ -18209,8 +18209,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/956.lean, erdos_956)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-26"
   oeis: ["possible"]
   formalized:
     state: "yes"
@@ -22046,8 +22046,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/1153.lean, erdos_1153)."
   status:
-    state: "proved"
-    last_update: "2026-02-27"
+    state: "proved (Lean)"
+    last_update: "2026-12-26"
   formalized:
     state: "yes"
     last_update: "2026-12-25"
@@ -22921,8 +22921,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/1199.lean, erdos_1199)."
   status:
-    state: "open"
-    last_update: "2026-04-04"
+    state: "open (Lean)"
+    last_update: "2026-12-26"
   formalized:
     state: "yes"
     last_update: "2026-05-04"
