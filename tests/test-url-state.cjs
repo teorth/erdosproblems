@@ -58,3 +58,27 @@ test('large safe page sizes remain supported', () => {
     input.value = '10000';
     assert.equal(context.getPageSizeFromUI(), 10000);
 });
+
+test('committing a bad or unchanged page size leaves the current page alone', () => {
+    const { context, input } = app();
+    const handlers = {};
+    input.addEventListener = (event, handler) => { handlers[event] = handler; };
+    context.clearTimeout = () => {};
+    let updates = 0;
+    context.updateTable = () => { updates++; };
+    vm.runInContext('currentPage = 4', context);
+    context.initializePaginationListeners();
+
+    for (const value of ['', '0', '2.5', '100']) {
+        input.value = value;
+        handlers.change();
+        assert.equal(vm.runInContext('currentPage', context), 4);
+        assert.equal(input.value, '100');
+        assert.equal(updates, 0);
+    }
+    input.value = '50';
+    handlers.change();
+    assert.equal(vm.runInContext('currentPage', context), 1);
+    assert.equal(vm.runInContext('pageSize', context), 50);
+    assert.equal(updates, 1);
+});

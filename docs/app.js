@@ -73,6 +73,7 @@ function initializePaginationListeners() {
 
         const applyPageSize = () => {
             const newSize = getPageSizeFromUI();
+            if (newSize === pageSize) return;
             pageSize = newSize;
             // Changing page size should reset to page 1
             currentPage = 1;
@@ -89,6 +90,7 @@ function initializePaginationListeners() {
         pageSizeInput.addEventListener('change', () => {
             clearTimeout(inputTimeout);
             applyPageSize();
+            setPageSizeInUI(pageSize);
         });
     }
 }
