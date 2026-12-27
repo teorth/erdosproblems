@@ -3006,7 +3006,10 @@
     last_update: "2025-08-31"
   formal_status:
     state: "unformalized"
-    note: "Part (ii) and all uniformities t != 3 of part (i) formalized in Lean: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000075&version=1 (linked via formal_proof in google-deepmind/formal-conjectures FormalConjectures/ErdosProblems/161.lean, erdos_161.parts.ii; doi:10.5281/zenodo.25470018); t = 3 at alpha = 0 remains open."
+    note: "Part (ii) and all uniformities t != 3 of part (i) formalized in Lean: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000075&version=1
+      (linked via formal_proof in google-deepmind/formal-conjectures FormalConjectures/ErdosProblems/161.lean,
+      erdos_161.parts.ii; doi:10.5281/zenodo.25470018); t = 3 at alpha = 0 remains
+      open."
   status:
     state: "open"
     last_update: "2025-08-31"
@@ -14048,7 +14051,11 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-27"
+    url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000233"
+    note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
+      (FormalConjectures/ErdosProblems/738.lean, erdos_738)."
   status:
     state: "open"
     last_update: "2025-08-31"
