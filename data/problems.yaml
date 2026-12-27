@@ -14057,8 +14057,8 @@
     note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
       (FormalConjectures/ErdosProblems/738.lean, erdos_738)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-27"
   oeis: ["N/A"]
   formalized:
     state: "yes"
