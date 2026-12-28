@@ -6284,6 +6284,7 @@
     last_update: "2025-11-25"
   forum:
     posts: 1
+  comments: "proposed [Lean characterization](https://github.com/kgwdonkey/lean-math-proofs/tree/5584bcf/problems/erdos-332)"
   tags: ["number theory"]
 
 - number: "333"
