@@ -17961,7 +17961,7 @@
   status:
     state: "open (Lean)"
     last_update: "2026-12-18"
-  oeis: ["A085252", "A085253", "A085255"]
+  oeis: ["A085252", "A085253", "A085254", "A085255"]
   formalized:
     state: "yes"
     last_update: "2025-08-31"
