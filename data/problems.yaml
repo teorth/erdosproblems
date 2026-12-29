@@ -7362,10 +7362,11 @@
     state: "Lean"
     last_update: "2026-12-28"
     url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000124&version=1"
-    note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/389.lean, erdos_389)."
+    note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
+      (FormalConjectures/ErdosProblems/389.lean, erdos_389)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-28"
   oeis: ["A375071"]
   formalized:
     state: "yes"
@@ -7504,10 +7505,11 @@
     state: "Lean"
     last_update: "2026-12-28"
     url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000124&version=1"
-    note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/396.lean, erdos_396)."
+    note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
+      (FormalConjectures/ErdosProblems/396.lean, erdos_396)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-28"
   oeis: ["A375077"]
   formalized:
     state: "yes"
@@ -13840,10 +13842,11 @@
     state: "Lean"
     last_update: "2026-12-28"
     url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000124&version=1"
-    note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/727.lean, erdos_727)."
+    note: "Linked via formal_proof annotations in google-deepmind/formal-conjectures
+      (FormalConjectures/ErdosProblems/727.lean, erdos_727)."
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2026-12-28"
   oeis: ["A002503", "A343507", "A389396"]
   formalized:
     state: "yes"
