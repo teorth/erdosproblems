@@ -21068,7 +21068,7 @@
     posts: 7
     proof_claims: 2
     proof_claim_posts: 1
-  oeis: ["A392164"]
+  oeis: ["A392164", "A392165"]
   tags: ["number theory"]
 
 - number: "1104"
