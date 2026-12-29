@@ -7868,7 +7868,7 @@
   status:
     state: "open"
     last_update: "2025-08-31"
-  oeis: ["possible"]
+  oeis: ["A078776", "A326817", "A327880", "A328056", "possible"]
   formalized:
     state: "no"
     last_update: "2025-08-31"
