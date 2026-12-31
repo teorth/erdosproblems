@@ -13630,7 +13630,7 @@
   status:
     state: "solved (Lean)"
     last_update: "2026-11-28"
-  oeis: ["possible"]
+  oeis: ["A038110", "A038111", "A342479", "A342480", "A378720", "A378721", "possible"]
   formalized:
     state: "yes"
     last_update: "2026-09-20"
