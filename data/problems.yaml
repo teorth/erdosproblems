@@ -18543,7 +18543,7 @@
   status:
     state: "open"
     last_update: "2025-08-31"
-  oeis: ["possible"]
+  oeis: ["A076871", "A076872", "A004825", "possible"]
   formalized:
     state: "yes"
     last_update: "2025-08-31"
