@@ -148,7 +148,7 @@ Items parked with a reason. `triage.py` reports anything written **#N** here as
 | item | state |
 | --- | --- |
 | **#479** (620 → solved) | Waiting for the problem page to cite arXiv:2607.16118. As of its 2026-12-21 edit, the page links the Palomar proof (PALOMAR-2026-12-10-000002) only as an unendorsed claim under "Recent developments", and its commentary still gives the old bounds. 620 is already `open (Lean)`. |
-| **#570** (742 → proved) | Waiting for the page to cite the Das–Fox preprint. |
+| **#570** (742 → proved) | Waiting for the page to cite the Das–Fox preprint. As of its 2026-12-29 edit, the page links a paper claiming the result for all n only as an unendorsed claim under "Recent developments"; the commentary still says Füredi proved it for large n. |
 | **#562** (20, 114) | Waiting for formal-conjectures to link the proofs; asked to drop the note on 634. |
 | **#787** (1152) | Palomar registration pending (author's statement, 2026-12-22); merge once the entry is registered and the url matches it. |
 | **#800** (99) | Lean proof in the contributor's own repository; not on Palomar (the author says the build exceeds its time limit, and a smaller version is in preparation) and not linked by formal-conjectures. Merge once either covers it. |
