@@ -20656,7 +20656,10 @@
     state: "open"
     last_update: "2026-03-14"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-31"
+    url: "https://github.com/spiderduckpig/erdos-1045-lean/tree/1c31f967374b403e4c6432b65601d6dec63c6bd7"
+    note: "Exact maximum and attainment for every n, with uniqueness up to translation, rotation and relabeling."
   status:
     state: "open"
     last_update: "2026-03-14"
