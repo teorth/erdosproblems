@@ -24054,7 +24054,10 @@
     state: "open"
     last_update: "2026-09-12"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2026-12-30"
+    url: "https://github.com/tokengr1nder/Erdos1218/blob/75031a0c31ad96045de1eed8d2a62eadde6c14ff/Erdos1218Proof.lean#L2915-L2921"
+    note: "Lean proof of the formal-conjectures statement erdos_1218. Written argument in the same repository."
   status:
     state: "open"
     last_update: "2026-09-12"
