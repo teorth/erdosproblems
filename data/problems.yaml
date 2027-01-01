@@ -20450,7 +20450,10 @@
     state: "open"
     last_update: "2025-12-26"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2027-01-01"
+    url: "https://github.com/Ghuffy1/erdos-1035/blob/c57dc858acc3aa88cf3f04f3a9c6166065d920a5/Erdos1035.lean#L5994-L6025"
+    note: "Solved by Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer, Spanning hypercubes in graphs of high minimum degree, Theorem 1 (2026), https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.pdf. The url is their Lean proof. Independent Lean proof at https://github.com/tokengr1nder/Erdos1035/tree/f62a8d940692df42cf57fce82ffb7d0a41302997. Palomar entry at https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000201"
   status:
     state: "open"
     last_update: "2025-12-26"
