@@ -6419,8 +6419,8 @@
       Yuanjie Ren (AI-assisted), covering degree at most two and X^4:
       https://github.com/CollinYuanjieRen/awards/blob/59bfa3d89ed9d59a49cc2fde1c5afad98cb843ef/submissions/jsp-000270-cyr/README.md
   status:
-    state: "open"
-    last_update: "2025-08-31"
+    state: "open (Lean)"
+    last_update: "2027-01-01"
   oeis: ["N/A"]
   formalized:
     state: "yes"
