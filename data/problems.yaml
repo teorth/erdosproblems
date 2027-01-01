@@ -6408,12 +6408,15 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2027-01-01"
+    url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000013&version=2"
     note: >-
-      Lean formalization contribution by Collin Yuanjie Ren (AI-assisted): Sidon-polynomial
-      obstruction for degree at most two and for X^4; no resolution of the general
-      polynomial
-      question. Proof and reproduction:
+      Linked via the formal_proof annotation in google-deepmind/formal-conjectures
+      (FormalConjectures/ErdosProblems/324.lean, erdos_324). Proof source:
+      https://github.com/max-otc/crx-erdos-324 (AI-written; its authors report no
+      human mathematician check yet). Earlier partial Lean contribution by Collin
+      Yuanjie Ren (AI-assisted), covering degree at most two and X^4:
       https://github.com/CollinYuanjieRen/awards/blob/59bfa3d89ed9d59a49cc2fde1c5afad98cb843ef/submissions/jsp-000270-cyr/README.md
   status:
     state: "open"
