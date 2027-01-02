@@ -20040,7 +20040,7 @@
   formal_status:
     state: "Lean"
     last_update: "2027-01-01"
-    url: "https://github.com/rbethencourt/erdos-1015-bes-packing-proof/tree/a2ca22003f1d647a8df3004bfa89a7592b482f79"
+    url: "https://github.com/rbethencourt/erdos-1015-bes-packing-proof/tree/36aac9e99f9386b7029d9aa9fb313c0fa6937d74"
     note: "Lean 4 formalization of erdos_1015 by Ryan Bethencourt (with Gemini assistance), matching FormalConjectures/ErdosProblems/1015.lean; zero sorry, standard axioms only."
   status:
     state: "solved"
