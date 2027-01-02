@@ -2266,7 +2266,10 @@
     state: "open"
     last_update: "2025-08-31"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2027-01-01"
+    url: "https://github.com/rbethencourt/erdos-117-pyber-proof/tree/291f45e4fc8d1a6c0106cac4166bf5ecb39d28c8"
+    note: "Lean 4 formalization of erdos_117 by Ryan Bethencourt (with Gemini assistance), matching FormalConjectures/ErdosProblems/117.lean; zero sorry, standard axioms only."
   status:
     state: "open"
     last_update: "2025-08-31"
@@ -20038,7 +20041,10 @@
     state: "solved"
     last_update: "2025-09-10"
   formal_status:
-    state: "unformalized"
+    state: "Lean"
+    last_update: "2027-01-01"
+    url: "https://github.com/rbethencourt/erdos-1015-bes-packing-proof/tree/36aac9e99f9386b7029d9aa9fb313c0fa6937d74"
+    note: "Lean 4 formalization of erdos_1015 by Ryan Bethencourt (with Gemini assistance), matching FormalConjectures/ErdosProblems/1015.lean; zero sorry, standard axioms only."
   status:
     state: "solved"
     last_update: "2025-09-10"
